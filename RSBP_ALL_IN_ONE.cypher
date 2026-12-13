@@ -1,4 +1,4 @@
-// RSBP ALL IN ONE. Kelompok aji raja ngoding.
+// RSBP ALL IN ONE. Kelompok Mamah kenapa aku ga sigma.
 // Neo4j Community 5.26. Tested with the real embedded engine.
 // Contains ALL reference and synthetic data. No CSV, Python, APOC, or internet needed to import.
 // Use a dedicated database. This script merges data and does not delete anything.
