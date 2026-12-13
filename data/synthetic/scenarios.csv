@@ -1,0 +1,17 @@
+scenario_id,name,absent_code,synthetic
+scenario:absent_A,Kandidat A absen,A,True
+scenario:absent_B,Kandidat B absen,B,True
+scenario:absent_C,Kandidat C absen,C,True
+scenario:absent_D,Kandidat D absen,D,True
+scenario:absent_E,Kandidat E absen,E,True
+scenario:absent_F,Kandidat F absen,F,True
+scenario:absent_G,Kandidat G absen,G,True
+scenario:absent_H,Kandidat H absen,H,True
+scenario:absent_I,Kandidat I absen,I,True
+scenario:absent_J,Kandidat J absen,J,True
+scenario:absent_K,Kandidat K absen,K,True
+scenario:absent_L,Kandidat L absen,L,True
+scenario:absent_M,Kandidat M absen,M,True
+scenario:absent_N,Kandidat N absen,N,True
+scenario:absent_O,Kandidat O absen,O,True
+scenario:baseline,Semua tersedia,,True

@@ -1,0 +1,59 @@
+{
+  "source_file": "RSBP_ALL_IN_ONE.cypher",
+  "source_sha256": "0f72f0b01400d7bafc02e4fd9fccc783234604464fc60872a50ede94b2c9c891",
+  "synthetic_disclaimer": "Seluruh profil kandidat, penilaian, proyek, tim, dan ketersediaan skenario merupakan data sintetis untuk evaluasi model dan bukan hasil observasi individu nyata.",
+  "esco_reference_dataset": {
+    "name": "ESCO 1.2.1 English",
+    "version": "1.2.1",
+    "language": "en",
+    "sha256": "f9761b0b52be1828b38a3e5e0ae59a93a7b0ce358bc800f52f57a8b002adeb3e",
+    "url": "https://ec.europa.eu/esco/download/ESCO%20dataset%20-%20v1.2.1%20-%20classification%20-%20en%20-%20csv.zip",
+    "synthetic": false,
+    "id": "dataset:esco:1.2.1:en"
+  },
+  "integrity_checks": {
+    "invalid_assessment_status": 0,
+    "invalid_assessment_arity": 0,
+    "duplicate_candidate_assessment": 0,
+    "invalid_team_project_count": 0,
+    "empty_project_requirements": 0,
+    "empty_team": 0,
+    "ineligible_team_member": 0,
+    "missing_or_duplicate_availability": 0,
+    "unlabelled_synthetic_assessment": 0
+  },
+  "files": {
+    "candidates.csv": {
+      "rows": 15,
+      "sha256": "4dbc442668a37a4a2f959dddb03a1cfc415209c89262302bdb92ec661477f5be"
+    },
+    "assessments.csv": {
+      "rows": 75,
+      "sha256": "4bb53524b2bf37ea2852dfcd116dd2e80672deb52f4595e606f93d8bca28c1c6"
+    },
+    "projects.csv": {
+      "rows": 3,
+      "sha256": "dfc3c00eeecf7e9937fd94ef71092bc4e61ff9cc55e6ada9d6c12cdb0397740a"
+    },
+    "project_requirements.csv": {
+      "rows": 11,
+      "sha256": "3d59a88f4b61a5c542ef5baec03d43c81e1464a047556ce17b1365850f490459"
+    },
+    "teams.csv": {
+      "rows": 8,
+      "sha256": "c9cda95394960f28fab3c93cb5d122a7993a81a2016c2500de2dc18cfe7aeeee"
+    },
+    "team_members.csv": {
+      "rows": 17,
+      "sha256": "7d23835e8374398405d041eaaf6b641ab038f3fffd9582f5f2c84783f72c6fe2"
+    },
+    "scenarios.csv": {
+      "rows": 16,
+      "sha256": "d534ed378f8244f5d1bf1e1c9511aa3466984287869e3bc25b6cffcce31ccc28"
+    },
+    "availability.csv": {
+      "rows": 240,
+      "sha256": "e99ecd0d248fb35dfe8009192388fe66ed3e6da61380884c3bb31a12c4562d0d"
+    }
+  }
+}
