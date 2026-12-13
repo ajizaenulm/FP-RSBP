@@ -1,0 +1,9 @@
+team_id,name,project_id,origin,synthetic
+team:compact,Tim ringkas contoh proposal,project:demo,"manually designed example, not optimizer output",True
+team:data_model,Tim proyek pemodelan data,project:data_model,"manually designed example, not optimizer output",True
+team:extended,Tim proyek pengujian otomatis,project:automation,"manually designed example, not optimizer output",True
+team:gap,Tim dengan kebutuhan belum terpenuhi,project:demo,"manually designed example, not optimizer output",True
+team:resilient,Tim dengan dukungan berulang,project:demo,"manually designed example, not optimizer output",True
+team:single,Satu kandidat mencakup semua kebutuhan,project:demo,"manually designed example, not optimizer output",True
+team:uncertain,Tim dengan penilaian belum lengkap,project:demo,"manually designed example, not optimizer output",True
+team:unknown,Tim dengan semua penilaian belum diketahui,project:demo,"manually designed example, not optimizer output",True

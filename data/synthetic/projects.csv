@@ -1,0 +1,4 @@
+project_id,name,synthetic
+project:automation,Pengujian otomatis aplikasi data,True
+project:data_model,Pemodelan dan pengujian aplikasi data,True
+project:demo,Prototipe aplikasi data,True

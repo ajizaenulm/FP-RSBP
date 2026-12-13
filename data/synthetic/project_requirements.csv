@@ -1,0 +1,12 @@
+project_id,competency_uri,competency_name,importance,source
+project:automation,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,required,Synthetic project owner decision
+project:automation,http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73,develop automated software tests,required,Synthetic project owner decision
+project:automation,http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a,execute software tests,required,Synthetic project owner decision
+project:automation,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (computer programming),required,Synthetic project owner decision
+project:data_model,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,required,Synthetic project owner decision
+project:data_model,http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a,execute software tests,required,Synthetic project owner decision
+project:data_model,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (computer programming),required,Synthetic project owner decision
+project:data_model,http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779,create data models,required,Synthetic project owner decision
+project:demo,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,required,Synthetic project owner decision
+project:demo,http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a,execute software tests,required,Synthetic project owner decision
+project:demo,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (computer programming),required,Synthetic project owner decision

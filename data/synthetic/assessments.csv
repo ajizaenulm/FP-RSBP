@@ -1,0 +1,76 @@
+assessment_id,candidate_id,candidate_code,competency_uri,competency_name,label,status,evidence,synthetic
+assessment:A:M,candidate:A,A,http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779,create data models,A / M,developing,"Synthetic fixture, not a real assessment",True
+assessment:A:P,candidate:A,A,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (computer programming),A / P,owned,"Synthetic fixture, not a real assessment",True
+assessment:A:Q,candidate:A,A,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,A / Q,developing,"Synthetic fixture, not a real assessment",True
+assessment:A:R,candidate:A,A,http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a,execute software tests,A / R,developing,"Synthetic fixture, not a real assessment",True
+assessment:A:T,candidate:A,A,http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73,develop automated software tests,A / T,developing,"Synthetic fixture, not a real assessment",True
+assessment:B:M,candidate:B,B,http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779,create data models,B / M,developing,"Synthetic fixture, not a real assessment",True
+assessment:B:P,candidate:B,B,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (computer programming),B / P,developing,"Synthetic fixture, not a real assessment",True
+assessment:B:Q,candidate:B,B,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,B / Q,owned,"Synthetic fixture, not a real assessment",True
+assessment:B:R,candidate:B,B,http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a,execute software tests,B / R,developing,"Synthetic fixture, not a real assessment",True
+assessment:B:T,candidate:B,B,http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73,develop automated software tests,B / T,developing,"Synthetic fixture, not a real assessment",True
+assessment:C:M,candidate:C,C,http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779,create data models,C / M,developing,"Synthetic fixture, not a real assessment",True
+assessment:C:P,candidate:C,C,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (computer programming),C / P,developing,"Synthetic fixture, not a real assessment",True
+assessment:C:Q,candidate:C,C,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,C / Q,developing,"Synthetic fixture, not a real assessment",True
+assessment:C:R,candidate:C,C,http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a,execute software tests,C / R,owned,"Synthetic fixture, not a real assessment",True
+assessment:C:T,candidate:C,C,http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73,develop automated software tests,C / T,developing,"Synthetic fixture, not a real assessment",True
+assessment:D:M,candidate:D,D,http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779,create data models,D / M,developing,"Synthetic fixture, not a real assessment",True
+assessment:D:P,candidate:D,D,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (computer programming),D / P,developing,"Synthetic fixture, not a real assessment",True
+assessment:D:Q,candidate:D,D,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,D / Q,owned,"Synthetic fixture, not a real assessment",True
+assessment:D:R,candidate:D,D,http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a,execute software tests,D / R,owned,"Synthetic fixture, not a real assessment",True
+assessment:D:T,candidate:D,D,http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73,develop automated software tests,D / T,developing,"Synthetic fixture, not a real assessment",True
+assessment:E:M,candidate:E,E,http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779,create data models,E / M,developing,"Synthetic fixture, not a real assessment",True
+assessment:E:P,candidate:E,E,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (computer programming),E / P,owned,"Synthetic fixture, not a real assessment",True
+assessment:E:Q,candidate:E,E,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,E / Q,owned,"Synthetic fixture, not a real assessment",True
+assessment:E:R,candidate:E,E,http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a,execute software tests,E / R,developing,"Synthetic fixture, not a real assessment",True
+assessment:E:T,candidate:E,E,http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73,develop automated software tests,E / T,developing,"Synthetic fixture, not a real assessment",True
+assessment:F:M,candidate:F,F,http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779,create data models,F / M,developing,"Synthetic fixture, not a real assessment",True
+assessment:F:P,candidate:F,F,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (computer programming),F / P,owned,"Synthetic fixture, not a real assessment",True
+assessment:F:Q,candidate:F,F,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,F / Q,developing,"Synthetic fixture, not a real assessment",True
+assessment:F:R,candidate:F,F,http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a,execute software tests,F / R,owned,"Synthetic fixture, not a real assessment",True
+assessment:F:T,candidate:F,F,http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73,develop automated software tests,F / T,developing,"Synthetic fixture, not a real assessment",True
+assessment:G:M,candidate:G,G,http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779,create data models,G / M,developing,"Synthetic fixture, not a real assessment",True
+assessment:G:P,candidate:G,G,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (computer programming),G / P,developing,"Synthetic fixture, not a real assessment",True
+assessment:G:Q,candidate:G,G,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,G / Q,owned,"Synthetic fixture, not a real assessment",True
+assessment:G:R,candidate:G,G,http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a,execute software tests,G / R,unknown,"Synthetic fixture, not a real assessment",True
+assessment:G:T,candidate:G,G,http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73,develop automated software tests,G / T,developing,"Synthetic fixture, not a real assessment",True
+assessment:H:M,candidate:H,H,http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779,create data models,H / M,developing,"Synthetic fixture, not a real assessment",True
+assessment:H:P,candidate:H,H,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (computer programming),H / P,owned,"Synthetic fixture, not a real assessment",True
+assessment:H:Q,candidate:H,H,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,H / Q,developing,"Synthetic fixture, not a real assessment",True
+assessment:H:R,candidate:H,H,http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a,execute software tests,H / R,developing,"Synthetic fixture, not a real assessment",True
+assessment:H:T,candidate:H,H,http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73,develop automated software tests,H / T,owned,"Synthetic fixture, not a real assessment",True
+assessment:I:M,candidate:I,I,http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779,create data models,I / M,owned,"Synthetic fixture, not a real assessment",True
+assessment:I:P,candidate:I,I,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (computer programming),I / P,developing,"Synthetic fixture, not a real assessment",True
+assessment:I:Q,candidate:I,I,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,I / Q,owned,"Synthetic fixture, not a real assessment",True
+assessment:I:R,candidate:I,I,http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a,execute software tests,I / R,developing,"Synthetic fixture, not a real assessment",True
+assessment:I:T,candidate:I,I,http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73,develop automated software tests,I / T,developing,"Synthetic fixture, not a real assessment",True
+assessment:J:M,candidate:J,J,http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779,create data models,J / M,developing,"Synthetic fixture, not a real assessment",True
+assessment:J:P,candidate:J,J,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (computer programming),J / P,developing,"Synthetic fixture, not a real assessment",True
+assessment:J:Q,candidate:J,J,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,J / Q,developing,"Synthetic fixture, not a real assessment",True
+assessment:J:R,candidate:J,J,http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a,execute software tests,J / R,owned,"Synthetic fixture, not a real assessment",True
+assessment:J:T,candidate:J,J,http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73,develop automated software tests,J / T,owned,"Synthetic fixture, not a real assessment",True
+assessment:K:M,candidate:K,K,http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779,create data models,K / M,owned,"Synthetic fixture, not a real assessment",True
+assessment:K:P,candidate:K,K,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (computer programming),K / P,unknown,"Synthetic fixture, not a real assessment",True
+assessment:K:Q,candidate:K,K,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,K / Q,developing,"Synthetic fixture, not a real assessment",True
+assessment:K:R,candidate:K,K,http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a,execute software tests,K / R,owned,"Synthetic fixture, not a real assessment",True
+assessment:K:T,candidate:K,K,http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73,develop automated software tests,K / T,developing,"Synthetic fixture, not a real assessment",True
+assessment:L:M,candidate:L,L,http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779,create data models,L / M,developing,"Synthetic fixture, not a real assessment",True
+assessment:L:P,candidate:L,L,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (computer programming),L / P,developing,"Synthetic fixture, not a real assessment",True
+assessment:L:Q,candidate:L,L,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,L / Q,owned,"Synthetic fixture, not a real assessment",True
+assessment:L:R,candidate:L,L,http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a,execute software tests,L / R,owned,"Synthetic fixture, not a real assessment",True
+assessment:L:T,candidate:L,L,http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73,develop automated software tests,L / T,owned,"Synthetic fixture, not a real assessment",True
+assessment:M:M,candidate:M,M,http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779,create data models,M / M,owned,"Synthetic fixture, not a real assessment",True
+assessment:M:P,candidate:M,M,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (computer programming),M / P,owned,"Synthetic fixture, not a real assessment",True
+assessment:M:Q,candidate:M,M,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,M / Q,developing,"Synthetic fixture, not a real assessment",True
+assessment:M:R,candidate:M,M,http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a,execute software tests,M / R,developing,"Synthetic fixture, not a real assessment",True
+assessment:M:T,candidate:M,M,http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73,develop automated software tests,M / T,developing,"Synthetic fixture, not a real assessment",True
+assessment:N:M,candidate:N,N,http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779,create data models,N / M,developing,"Synthetic fixture, not a real assessment",True
+assessment:N:P,candidate:N,N,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (computer programming),N / P,owned,"Synthetic fixture, not a real assessment",True
+assessment:N:Q,candidate:N,N,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,N / Q,owned,"Synthetic fixture, not a real assessment",True
+assessment:N:R,candidate:N,N,http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a,execute software tests,N / R,owned,"Synthetic fixture, not a real assessment",True
+assessment:N:T,candidate:N,N,http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73,develop automated software tests,N / T,developing,"Synthetic fixture, not a real assessment",True
+assessment:O:M,candidate:O,O,http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779,create data models,O / M,unknown,"Synthetic fixture, not a real assessment",True
+assessment:O:P,candidate:O,O,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (computer programming),O / P,unknown,"Synthetic fixture, not a real assessment",True
+assessment:O:Q,candidate:O,O,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,O / Q,unknown,"Synthetic fixture, not a real assessment",True
+assessment:O:R,candidate:O,O,http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a,execute software tests,O / R,unknown,"Synthetic fixture, not a real assessment",True
+assessment:O:T,candidate:O,O,http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73,develop automated software tests,O / T,unknown,"Synthetic fixture, not a real assessment",True
