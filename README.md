@@ -6,7 +6,7 @@ Departemen Teknik Informatika, FTEIC — Institut Teknologi Sepuluh Nopember (20
 
 ## Anggota Kelompok & Branch Git
 
-| Nama Mahasiswa | NRP | Branch Kerja | Fokus File Utama |
+| Nama Mahasiswa | NRP | Saran Nama Branch | Fokus File Utama |
 | :--- | :--- | :--- | :--- |
 | **Achmad Hasan Al Fikri** | `5025231052` | `dev/achmad` | `src/data_audit.py`, `src/neo4j_loader.py`, `src/optimizer.py`, `ui/page_explain.py`, `tests/test_data_and_perf.py`, `data/clean/` |
 | **Aji Zaenul Musthofa** | `5025241065` | `dev/aji` | `RSBP_ALL_IN_ONE.cypher`, `data/synthetic/`, `src/simulation.py`, `src/network_eval.py`, `ui/page_simulation.py`, `tests/test_network_eval.py` |
@@ -41,14 +41,13 @@ FP-RSBP/
 
 ## Panduan Cepat Mulai Kerja untuk Setiap Anggota
 
-### 1. Clone Repositori & Pindah ke Branch Masing-Masing
+### 1. Clone Repositori & Buat Branch Masing-Masing dari `main`
 ```bash
 git clone https://github.com/ajizaenulm/FP-RSBP.git
 cd FP-RSBP
-git fetch --all
-git checkout dev/<nama>
+git checkout -b dev/<nama>
 ```
-*(Ganti `<nama>` dengan `achmad`, `aji`, `arya`, atau `hajendra`.)*
+*(Ganti `<nama>` dengan `achmad`, `aji`, `arya`, atau `hajendra` — atau boleh juga per fitur/step, mis. `feat/<nama>-<step>`.)*
 
 ### 2. Setup Environment Python
 ```bash
@@ -67,17 +66,17 @@ pip install -r requirements.txt
 3. Pastikan total node = **1.879** dan relasi = **10.769**, serta semua cek integritas (Blok 64) menghasilkan `violations = 0`.
 
 ### 4. Aturan Kerja Harian (Anti-Konflik)
-1. **Jangan push langsung ke `main`.** Selalu kerja di branch `dev/<nama>` masing-masing.
+1. **Jangan push langsung ke `main`.** Buat branch sendiri dari `main` (`git checkout -b dev/<nama>` atau `git checkout -b feat/<nama>-<step>`), lalu kerjakan tugasmu di sana.
 2. **Patuhi kontrak data bersama** di `src/schemas.py` agar modul Python (Step 4) dan halaman Streamlit (Step 5) bisa dikerjakan paralel.
 3. **Sebelum mulai kerja tiap sesi**, tarik pembaruan terbaru dari `main`:
    ```bash
    git checkout dev/<nama>
    git pull origin main
    ```
-4. **Setelah selesai 1 fitur/step**, commit & push ke branch sendiri, lalu buka **Pull Request ke `main`** di GitHub untuk review singkat 1 teman:
+4. **Setelah selesai 1 fitur/step**, commit & push branch kamu ke GitHub, lalu buka **Pull Request ke `main`** untuk review singkat 1 teman:
    ```bash
    git add .
    git commit -m "step4: implementasi <ringkasan fitur>"
-   git push origin dev/<nama>
+   git push -u origin dev/<nama>
    ```
 5. **Khusus file `.owl` di `ontology/`**: kerjakan estafet sesuai urutan di [ontology/README.md](./ontology/README.md) agar tidak terjadi konflik XML.

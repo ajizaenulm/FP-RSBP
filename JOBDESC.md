@@ -92,9 +92,9 @@ Karena [RSBP_ALL_IN_ONE.cypher](./RSBP_ALL_IN_ONE.cypher) sudah menyediakan skem
 
 ## Pembagian Pekerjaan per Branch Git (Peta File & Anti-Konflik)
 
-Semua anggota bekerja di branch masing-masing (diturunkan dari `main` yang sudah berisi `RSBP_ALL_IN_ONE.cypher` dan kontrak `src/schemas.py`), lalu menggabungkan hasil ke `main` lewat **Pull Request**.
+Setiap anggota **membuat branch sendiri dari `main`** (`git checkout -b dev/<nama>` atau per fitur/step `git checkout -b feat/<nama>-<step>`) yang sudah berisi `RSBP_ALL_IN_ONE.cypher` dan kontrak `src/schemas.py`, lalu menggabungkan hasil ke `main` lewat **Pull Request**.
 
-| Branch | Pemilik (Nama & NRP) | File / Folder yang Dikelola | Urutan Kerja Cepat di Branch |
+| Saran Branch | Pemilik (Nama & NRP) | File / Folder yang Dikelola | Urutan Kerja Cepat di Branch |
 | :--- | :--- | :--- | :--- |
 | **`dev/achmad`** | **Achmad Hasan Al Fikri** (`5025231052`) | `src/data_audit.py`, `data/clean/`, `ontology/` (tahap 1: kelas & data properties), `src/neo4j_loader.py`, `neo4j/queries/integrity_checks.cypher`, `src/optimizer.py`, `ui/page_explain.py`, `tests/test_data_and_perf.py` | 1) Audit & cleaning CSV ESCO + kerangka kelas `.owl` (PR dulu agar Aji bisa lanjut `.owl`) → 2) Loader Neo4j & enumerasi 1.940 kombinasi `W(p,T)` → 3) Panel explainability & integrasi end-to-end UI → 4) Uji integritas impor & benchmark performa → 5) Laporan Google Docs & Demo Sesi 1. |
 | **`dev/aji`** | **Aji Zaenul Musthofa** (`5025241065`) | `data/synthetic/`, `ontology/` (tahap 2: object properties & pemetaan OWL↔Neo4j), `RSBP_ALL_IN_ONE.cypher`, `src/simulation.py`, `ui/page_simulation.py`, `src/network_eval.py`, `tests/test_network_eval.py` | 1) Dataset sintetis terpisah & verifikasi `RSBP_ALL_IN_ONE.cypher` → 2) Object properties `.owl` (estafet setelah Achmad) → 3) Modul simulasi ketidakhadiran & kandidat pengganti → 4) Halaman simulasi & visualisasi graf Streamlit → 5) Evaluasi struktur jaringan → 6) Laporan Google Docs, finalisasi repo & Demo Sesi 2. |
