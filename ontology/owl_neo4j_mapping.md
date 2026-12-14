@@ -1,7 +1,7 @@
 # Pemetaan Ontologi (OWL 2 / Protégé) ke Property Graph (Neo4j 5.26)
 
 **Penanggung Jawab:** Aji Zaenul Musthofa (`5025241065`) — Step 2 (Bagian *Object Properties*, *Domain/Range*, *Cardinality*, dan Pemetaan OWL ↔ Neo4j)  
-**Acuan:** `Proposal_FP_RSBP_Pembentukan_Tim_Template_Baru.pdf` (Bab 4.1–4.3) dan `RSBP_ALL_IN_ONE.cypher` (1.879 node, 10.769 relasi)
+**Acuan:** Proposal Final Project RSBP (Bab 4.1–4.3) dan `RSBP_ALL_IN_ONE.cypher` (1.879 node, 10.769 relasi)
 
 > **Catatan Estafet `.owl`:** Dokumen ini menjadi spesifikasi teknis *Object Properties* dan pemetaan skema agar siap dimasukkan ke berkas `.owl` di Protégé tepat setelah tahap 1 (hierarki kelas & *data properties* oleh Achmad) di-merge ke `main`.
 

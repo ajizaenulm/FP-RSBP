@@ -4,24 +4,49 @@ Final Project Mata Kuliah **Rekayasa Sistem Berbasis Pengetahuan (RSBP)**
 Departemen Teknik Informatika, FTEIC — Institut Teknologi Sepuluh Nopember (2026)  
 **Dosen Pengajar:** Adhatus Solichah Ahmadiyah, Ir., S.Kom., M.Sc.
 
-## Anggota Kelompok & Branch Git
+## Anggota Kelompok I
 
-| Nama Mahasiswa | NRP | Saran Nama Branch | Fokus File Utama |
-| :--- | :--- | :--- | :--- |
-| **Achmad Hasan Al Fikri** | `5025231052` | `dev/achmad` | `src/data_audit.py`, `src/neo4j_loader.py`, `src/optimizer.py`, `ui/page_explain.py`, `tests/test_data_and_perf.py`, `data/clean/` |
-| **Aji Zaenul Musthofa** | `5025241065` | `dev/aji` | `RSBP_ALL_IN_ONE.cypher`, `data/synthetic/`, `src/simulation.py`, `src/network_eval.py`, `ui/page_simulation.py`, `tests/test_network_eval.py` |
-| **Arya Rangga Putra Pratama** | `5025241072` | `dev/arya` | `neo4j/queries/`, `src/neo4j_client.py`, `src/rules.py`, `ui/page_recommend.py`, `tests/test_golden_30_cases.py`, `ontology/` (instance & reasoner) |
-| **Hajendra Herlambang** | `5025241101` | `dev/hajendra` | `src/explainer.py`, `ui/app.py`, `ui/page_input.py`, `tests/test_independent_and_hygiene.py`, `ontology/` (SWRL & batas semantik), `neo4j/queries/` (visualisasi) |
+| Nama Mahasiswa | NRP |
+| :--- | :--- |
+| **Achmad Hasan Al Fikri** | `5025231052` |
+| **Aji Zaenul Musthofa** | `5025241065` |
+| **Arya Rangga Putra Pratama** | `5025241072` |
+| **Hajendra Herlambang** | `5025241101` |
 
-> **Daftar Tugas Lengkap (2 Kolom per Step RSBP):** lihat [JOBDESC.md](./JOBDESC.md).  
-> **Dokumen Proposal Acuan:** [Proposal_FP_RSBP_Pembentukan_Tim_Template_Baru.pdf](./Proposal_FP_RSBP_Pembentukan_Tim_Template_Baru.pdf).  
-> **Google Docs Laporan Akhir:** [Buka Google Docs Laporan](https://docs.google.com/document/d/1wE_g3EzKvtPBGrBh8-dInqQyTnuWd5GjbeTORVRckQI/edit) *(pastikan menulis Laporan Akhir di tab khusus topik Pembentukan Tim & Ketahanan Kompetensi)*.
+> **Ringkasan Pembagian Tugas (2 Kolom per Step RSBP):** [JOBDESC.md](JOBDESC.md)  
+> **Hasil Evaluasi Lengkap:** [docs/EVALUASI.md](docs/EVALUASI.md) · **Tangkapan Layar Bukti:** [docs/bukti](docs/bukti) · **Validasi Ontologi:** [ontology/VALIDASI.md](ontology/VALIDASI.md)
 
 ---
 
-## Menjalankan aplikasi lengkap
+## Struktur Repositori
 
-Gunakan Python 3.12. Jalankan perintah berikut dari folder yang berisi README ini. Contoh memakai PowerShell Windows dan tidak membutuhkan aktivasi lingkungan.
+```text
+FP-RSBP/
+├── ESCO dataset - v1.2.1 - classification - en - csv/  # 19 CSV mentah resmi ESCO v1.2.1
+├── RSBP_ALL_IN_ONE.cypher                              # Skrip impor Neo4j 5.26 (1.879 simpul, 10.769 relasi)
+├── app.py                                              # Titik masuk cepat Streamlit
+├── requirements.txt                                    # Dependensi Python 3.12
+├── .env.example                                        # Template kredensial Neo4j lokal
+├── JOBDESC.md                                          # Pembagian tugas aktual per Step RSBP
+├── data/
+│   ├── clean/                                          # CSV bersih ICT (97 pekerjaan, 1.158 kompetensi, 25 duplikat, kamus data)
+│   ├── synthetic/                                      # Data sintetis terpisah (15 kandidat, 75 penilaian, 3 proyek, 8 tim, 16 skenario)
+│   └── snapshot.json                                   # Snapshot lokal untuk demo tanpa server
+├── ontology/                                           # Ontologi OWL 2 & Turtle, builder, validasi HermiT/SWRL, pemetaan OWL-Neo4j
+├── neo4j/queries/                                      # 8 kueri Cypher berparameter dan cek integritas
+├── rsbp_team/                                          # Inti model, enumerasi eksak 1.940 kombinasi, dan CLI
+├── src/                                                # Kontrak schemas.py, audit data, loader/klien Neo4j, aturan, simulasi, evaluasi jaringan
+├── ui/                                                 # Aplikasi Streamlit (Rekomendasi, Evaluasi & Graf, Simulasi Absensi)
+├── scripts/                                            # Skrip evaluasi, benchmark, ekspor snapshot, dan validasi ontologi
+├── docs/                                               # Hasil evaluasi, benchmark, log Neo4j/HermiT/pytest, dan tangkapan layar bukti
+└── tests/                                              # 72 pengujian otomatis (30 kasus acuan, integrasi, jaringan, state hygiene)
+```
+
+---
+
+## Menjalankan Aplikasi Lengkap
+
+Gunakan Python 3.12. Jalankan perintah berikut dari folder akar repositori (contoh memakai PowerShell Windows):
 
 ```powershell
 py -3.12 -m venv .venv
@@ -30,25 +55,26 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m streamlit run ui/app.py
 ```
 
-Di Linux atau macOS gunakan `python3.12 -m venv .venv` lalu `source .venv/bin/activate`. Di Windows gunakan `.\.venv\Scripts\Activate.ps1` jika ingin mengaktifkan lingkungan. Setelah aktif, perintah di bawah bisa dijalankan dengan `python`. Alternatifnya, gunakan jalur Python dalam .venv seperti di atas. Jalankan `python -m pip install -r requirements.txt` untuk memasang dependensi.
+Di Linux atau macOS gunakan `python3.12 -m venv .venv` lalu `source .venv/bin/activate`, kemudian jalankan `python -m pip install -r requirements.txt`, `python -m pytest -q`, dan `python -m streamlit run ui/app.py`.
 
-### Demo tanpa server
+### Demo Tanpa Server (Snapshot JSON)
 
-1. Jalankan `python -m streamlit run ui/app.py` lalu buka alamat lokal yang muncul. `app.py` di akar repo juga dapat dipakai. Mode **Snapshot JSON** sudah berisi seluruh fakta untuk demo.
-2. Pilih **Prototipe aplikasi data**, batas empat, dan **A–F sesuai Tabel 2**. Mode ringkas menampilkan D dan E. Mode tahan gangguan menampilkan D, E dan F. Kembalikan ke **Semua kandidat** untuk membandingkan 1.940 kombinasi.
-3. Pada **Evaluasi dan graf**, buka jejak bukti. Masuk ke **Simulasi absensi** untuk menguji E absen dari D dan E. Python kehilangan penyedia dan cakupan turun ke 2/3. Ulangi dengan D, E dan F untuk memperoleh 3/3.
-4. Coba A dan D dengan D absen. B memulihkan SQL saja. L atau N memulihkan SQL dan pengujian. Jika L dan N tidak tersedia sejak awal, tidak ada solusi penuh dengan satu pengganti.
-5. Pilih kompetensi sendiri dari ESCO, catat alasannya dan sesuaikan penilaian sintetis. Panel **Catatan dan ekspor skenario** menyimpan salinan JSON untuk laporan. Antarmuka tidak menulis perubahan ke Neo4j.
+1. Jalankan `python -m streamlit run ui/app.py` (atau `app.py`) lalu buka alamat lokal yang muncul. Mode **Snapshot JSON** sudah memuat seluruh fakta untuk demonstrasi.
+2. Pilih **Prototipe aplikasi data**, batas empat anggota, dan **A–F sesuai Tabel 2**. Mode **Tim ringkas** menampilkan D dan E (`C = 1`, `W = 2/3`), sedangkan mode **Tim tahan gangguan** menampilkan D, E, dan F (`C = 1`, `W = 1`). Kembalikan ke **Semua kandidat** untuk membandingkan seluruh 1.940 kombinasi.
+3. Pada tab **Evaluasi dan graf**, periksa matriks status lima kategori, graf bipartit dukungan, derajat simpul, dan jejak bukti.
+4. Pada tab **Simulasi absensi**, uji E absen dari tim D dan E: Python kehilangan penyedia dan cakupan turun ke 2/3, sementara kandidat pengganti penuh (A, F, H, M, N) ditampilkan. Ulangi pada tim D, E, dan F untuk melihat cakupan tetap 3/3.
+5. Uji kasus multi-kehilangan pada tim A dan D dengan D absen: B memulihkan SQL saja (parsial), L atau N memulihkan SQL dan pengujian (penuh), dan jika L serta N tidak tersedia sejak awal maka tidak ada pengganti penuh tunggal.
+6. Pilih kompetensi sendiri dari katalog ESCO, catat alasannya, dan sesuaikan penilaian sintetis. Panel **Catatan dan ekspor skenario** menyimpan salinan JSON lokal tanpa mengubah basis data Neo4j.
 
-### Neo4j, ontologi dan pengujian
+### Neo4j, Ontologi, dan Pengujian
 
-Salin `.env.example` ke `.env` untuk konfigurasi Neo4j lokal. Gunakan Neo4j Community 5.26 dan basis data kosong khusus proyek untuk impor pertama. Jangan commit berkas .env. Pilih **satu** jalur impor.
+Salin `.env.example` ke `.env` untuk konfigurasi Neo4j lokal (jangan pernah commit `.env`). Gunakan Neo4j Community 5.26 pada basis data kosong khusus proyek, lalu pilih satu jalur impor:
 
-- `python -m src.neo4j_loader --import-empty` menjalankan skrip Cypher lengkap.
-- `python -m src.neo4j_loader --import-csv` membaca CSV bersih dan sintetis serta metadata, hubungan induk dan cakupan kandidat dari skrip Cypher. Pemeriksaan kesesuaian dilakukan sebelum impor.
-- `python -m src.neo4j_loader` memeriksa basis data yang sudah diimpor tanpa menulis ulang isinya. Pilih sumber Neo4j pada sidebar untuk memasukkan konfigurasi akses dan mencoba data langsung.
+- `python -m src.neo4j_loader --import-empty` menjalankan skrip `RSBP_ALL_IN_ONE.cypher` lengkap.
+- `python -m src.neo4j_loader --import-csv` memuat CSV bersih dan sintetis dengan pemeriksaan kesesuaian sebelum impor.
+- `python -m src.neo4j_loader` memverifikasi basis data yang sudah diimpor tanpa menulis ulang isinya.
 
-Gunakan `python scripts/validate_ontology.py` dengan Java 21 di PATH untuk memeriksa OWL, Turtle, HermiT dan aturan SWRL. Baca [cara membuka ontologi](ontology/VALIDASI.md) serta [parameter Cypher](neo4j/queries/README.md).
+Untuk memeriksa OWL, Turtle, reasoner HermiT, dan aturan SWRL (memerlukan Java 21 di `PATH`), jalankan `python scripts/validate_ontology.py`. Panduan rinci tersedia di [ontology/VALIDASI.md](ontology/VALIDASI.md) dan [neo4j/queries/README.md](neo4j/queries/README.md).
 
 ```bash
 python -m pytest -q
@@ -57,7 +83,7 @@ python scripts/benchmark.py --repeat 30 --out docs/benchmark.md
 python -m rsbp_team search --project project:demo --mode resilient
 ```
 
-Perintah regenerasi berikut diperlukan bila sumber berubah. Lakukan dalam urutan ini. Periksa perubahan data dan jalankan ulang seluruh pengujian setelahnya.
+Perintah regenerasi berikut dijalankan secara berurutan hanya bila berkas sumber diubah:
 
 ```bash
 python scripts/export_snapshot.py RSBP_ALL_IN_ONE.cypher data/snapshot.json
@@ -66,27 +92,9 @@ python ontology/build_ontology.py
 python scripts/validate_ontology.py
 ```
 
-### Bukti dan pembagian modul
+### Ringkasan Bukti dan Arsitektur Modul
 
-[Hasil evaluasi](docs/EVALUASI.md) · [Tangkapan layar](docs/bukti) · [Kamus dan asal data](data/clean/data_dictionary.md) · [Pengujian](tests/README.md)
-
-Modul `rsbp_team/` memuat inti pencarian, perhitungan dan CLI. Modul `src/` menyediakan fungsi untuk kontrak bersama di schemas.py, validasi data, koneksi dan simulasi Aji. Antarmuka mengirim satu snapshot yang sama ke semua tab. Tes membandingkan hasil perhitungan kedua jalur.
-
-
-## Kolaborasi
-
-### Aturan Kerja Harian (Anti-Konflik)
-1. **Jangan push langsung ke `main`.** Buat branch sendiri dari `main` (`git checkout -b dev/<nama>` atau `git checkout -b feat/<nama>-<step>`), lalu kerjakan tugasmu di sana.
-2. **Patuhi kontrak data bersama** di `src/schemas.py` agar modul Python (Step 4) dan halaman Streamlit (Step 5) bisa dikerjakan paralel.
-3. **Sebelum mulai kerja tiap sesi**, tarik pembaruan terbaru dari `main`:
-   ```bash
-   git checkout dev/<nama>
-   git pull origin main
-   ```
-4. **Setelah selesai 1 fitur/step**, commit & push branch kamu ke GitHub, lalu buka **Pull Request ke `main`** untuk review singkat 1 teman:
-   ```bash
-   git add -p
-   git commit -m "step4: implementasi <ringkasan fitur>"
-   git push -u origin dev/<nama>
-   ```
-5. **Khusus file `.owl` di `ontology/`**: kerjakan estafet sesuai urutan di [ontology/README.md](./ontology/README.md) agar tidak terjadi konflik XML.
+- [Hasil evaluasi](docs/EVALUASI.md) · [Benchmark waktu](docs/benchmark.md) · [Tangkapan layar](docs/bukti) · [Kamus dan asal data](data/clean/data_dictionary.md) · [Pengujian](tests/README.md)
+- Modul `rsbp_team/` memuat model keputusan, enumerasi eksak 1.940 kombinasi, dan CLI.
+- Modul `src/` memuat kontrak bersama `schemas.py`, audit data ESCO, loader/klien Neo4j, aturan dukungan, simulasi ketidakhadiran (`simulation.py`), evaluasi jaringan subgraf aktif (`network_eval.py`), dan generator penjelasan (`explainer.py`).
+- Seluruh 72 pengujian otomatis (`pytest`) memverifikasi integritas 1.879 simpul & 10.769 relasi, kesesuaian lintas jalur Neo4j–Python–HermiT, 30 kasus acuan (90/90 prediksi), *state hygiene*, dan antarmuka Streamlit.

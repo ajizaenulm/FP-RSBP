@@ -1,19 +1,16 @@
-# Folder Pengujian & Evaluasi (Step 6)
+# Folder Pengujian & Evaluasi
 
-Pembagian file pengujian agar tidak saling konflik:
-- **`dev/achmad`** → `tests/test_data_and_perf.py` (Validasi integritas data impor + benchmark performa hingga 15 kandidat)
-- **`dev/arya`** → `tests/test_golden_30_cases.py` & `tests/golden_cases.json` (~30 kasus acuan + perhitungan Precision & Recall)
-- **`dev/aji`** → `tests/test_network_eval.py` (Verifikasi evaluasi struktur jaringan: jumlah node/relasi, degree subgraf, connected components)
-- **`dev/hajendra`** → `tests/test_independent_and_hygiene.py` (Verifikasi independen $C(p,T)$ & $W(p,T)$, kelengkapan jalur bukti, dan *state hygiene*)
+Jalankan seluruh 72 pengujian otomatis dari akar repositori dengan:
 
-## Pengujian integrasi
+```bash
+python -m pytest -q
+```
 
-Jalankan `python -m pytest -q` dari akar repo. Peta tugas di atas adalah rancangan awal. Implementasi memakai berkas berikut.
+## Cakupan Berkas Pengujian
 
-- test_network_eval.py tetap menguji implementasi Aji.
-- test_reference_cases.py memeriksa kasus proposal, status H/U, pengganti, batas masukan, serta pembanding independen untuk semua 1.940 kombinasi.
-- test_integration.py mencakup antarmuka, validasi, kontrak modul dan 30 kasus di golden.csv. Label B, S, P, ?, X berturut-turut berarti cadangan, penyedia tunggal, penyedia tunggal dengan calon cadangan belum dinilai, belum terkonfirmasi dan tidak tercakup.
-- test_independent_and_hygiene.py membandingkan dua jalur penilaian untuk 128 konteks, menguji ekspor dan memastikan tampilan kembali ke keadaan awal.
-- scripts/benchmark.py mengukur waktu. scripts/evaluate_project.py menulis metrik, prediksi per keputusan dan evaluasi graf. Pengujian HermiT dan basis data punya perintah tersendiri di README utama.
+- `tests/test_network_eval.py` — Verifikasi 1.879 simpul & 10.769 relasi, 9 cek integritas, ekspor `data/synthetic/`, simulasi ketidakhadiran & kandidat pengganti (`full`/`partial`/`none`), serta evaluasi struktur subgraf aktif (`src/simulation.py`, `src/network_eval.py`).
+- `tests/test_reference_cases.py` — Pengujian kasus proposal, klasifikasi status H/U, kandidat pengganti, batas masukan, dan pembanding independen untuk seluruh 1.940 kombinasi.
+- `tests/test_integration.py` — Pengujian integrasi antarmuka Streamlit, validasi, kontrak modul, serta 30 kasus acuan pada `tests/golden.csv` (90 keputusan dengan label `B`, `S`, `P`, `?`, `X`).
+- `tests/test_independent_and_hygiene.py` — Perbandingan konsistensi dua jalur penilaian untuk 128 konteks, pengujian ekspor skenario, dan pemeriksaan *state hygiene* pada antarmuka.
 
-Validasi pengguna dan tinjauan silang kelompok harus dicatat setelah benar-benar dilakukan.
+Pengukuran waktu pencarian dan laporan evaluasi lengkap dijalankan melalui `scripts/benchmark.py` serta `scripts/evaluate_project.py`.
