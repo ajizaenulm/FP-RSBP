@@ -1,0 +1,58 @@
+{
+  "nodes": {
+    "Assessment": 75,
+    "Candidate": 15,
+    "Competency": 1325,
+    "Dataset": 1,
+    "ISCOGroup": 23,
+    "Occupation": 97,
+    "Project": 3,
+    "Scenario": 16,
+    "SkillGroup": 316,
+    "Team": 8
+  },
+  "edges": {
+    "ABOUT_COMPETENCY": 75,
+    "AVAILABLE_IN": 240,
+    "BROADER": 2481,
+    "CLASSIFIED_AS": 97,
+    "ELIGIBLE_CANDIDATE": 45,
+    "FOR_PROJECT": 8,
+    "FROM_DATASET": 1761,
+    "HAS_ASSESSMENT": 75,
+    "HAS_MEMBER": 17,
+    "REQUIRES_COMPETENCY": 5970
+  },
+  "unique_jobs": 3039,
+  "unique_skills": 13939,
+  "duplicate_rows": 25,
+  "direct": 1158,
+  "extra_ancestors": 167,
+  "missing_type": 5,
+  "relations": {
+    "essential": 2287,
+    "optional": 3672
+  },
+  "sha256": {
+    "ISCOGroups_en.csv": "edda8a541109f3f9944faed0be18bacbbfdcc05062a6d4ba99a5faef54b9ac05",
+    "broaderRelationsOccPillar_en.csv": "61116df6c06d66428ce7700ca87cc6854f8a18526a8692dfad999e79c30397df",
+    "broaderRelationsSkillPillar_en.csv": "a1594a1c74f6090c67fda211091b7f26426bb74f427120eabef505bbef8884fb",
+    "conceptSchemes_en.csv": "e25c5440530f7d27252fffdac239bb0dae969a0803c85626e8d8d513b442afbf",
+    "dictionary_en.csv": "cfc9a859a0c5b6269d521c2461cc5d5dfa2181d772fd1a253724e5b5dcf9bc72",
+    "digCompSkillsCollection_en.csv": "cc34f4a8518073e3773c73b5e6bf5589db3df9f78b42bf96284da255bc9067fb",
+    "digitalSkillsCollection_en.csv": "dd7429093e74442a701ceb7d51df21757160790c8c66d30e30164182e1c7f843",
+    "greenShareOcc_en.csv": "6eae75e111c794075ca50a2a9f18b129ab64e066223f288b10d42c38ae15e3c0",
+    "greenSkillsCollection_en.csv": "01b5456296ce0341287c1e5d7bed7f391b08670c680f960b8e861f534de53c65",
+    "languageSkillsCollection_en.csv": "8f9e95b91656d654820962ca397926373267d2408fe054a5143d29158f261ecf",
+    "occupationSkillRelations_en.csv": "4425c896ed235d81e9b33dcfb9620ad36631d165a46b3be56a073660c5548b17",
+    "occupations_en.csv": "bca65ba9d4db1bf78d1a354cf275fee963e026ac8a3ab63d10a32ef36da8bae5",
+    "researchOccupationsCollection_en.csv": "e7d3356187ad19722de5c62f77b12ddb58e02da88e8adbf28152cee84095243b",
+    "researchSkillsCollection_en.csv": "dc4f3cb03c8780489b64fc9cfdca906cc09a77a867c9767fb450826e47ab2a49",
+    "skillGroups_en.csv": "24d11125465e5ad62b535e28ce4f0d2d4a8c4de06fb49a0e32915499ca4be698",
+    "skillSkillRelations_en.csv": "13e8afa8e439a5609590a9b25835b1d647e493876a23f20e5c73890ca1ff9b43",
+    "skillsHierarchy_en.csv": "4a2fe51250c25a003c7571ac760ed4f58a2e38e101708b59caffdbfbd190eba1",
+    "skills_en.csv": "2270e4ac5deedf1a1f1d9bea41eb193cd187ecb2853328d9aae432da3ab4b349",
+    "transversalSkillsCollection_en.csv": "9ded3718d9f374903aeb57ad7e0a49fc31e9e3fb361d8810105cda688d31fb3d",
+    "RSBP_ALL_IN_ONE.cypher": "b44747db885a7e63a1c5dec9c9000b8419e364b03fdfdfd44bd1fee1f3698fc8"
+  }
+}

@@ -1,7 +1,14 @@
-"""Step 4 — Enumerasi eksak kombinasi tim (maks. 1.940) & perhitungan ketahanan W(p, T).
+from .rules import dataset, as_team
+from rsbp_team.search import search_teams, verify_result
 
-Branch : dev/achmad
-Owner  : Achmad Hasan Al Fikri (5025231052)
-Tools  : Python (itertools), pytest
-Kontrak: src/schemas.py (ProjectSnapshot -> list[TeamEvaluation])
-"""
+
+def recommend(snap, mode="compact", top_n=10):
+    ds = dataset(snap)
+    result = search_teams(
+        ds, snap.project_id, snap.scenario_id, snap.max_team_size, mode, top_n
+    )
+    rows = []
+    for r in result.results:
+        ev, rs = verify_result(ds, snap.project_id, r, snap.scenario_id)
+        rows.append(as_team(ds, ev, rs.w))
+    return rows

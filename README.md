@@ -19,53 +19,63 @@ Departemen Teknik Informatika, FTEIC — Institut Teknologi Sepuluh Nopember (20
 
 ---
 
-## Struktur Repositori
+## Menjalankan aplikasi lengkap
 
-```text
-FP-RSBP/
-├── ESCO dataset - v1.2.1 - classification - en - csv/  # 19 file CSV mentah ESCO v1.2.1 (jangan ubah)
-├── Proposal_FP_RSBP_Pembentukan_Tim_Template_Baru.pdf  # Proposal resmi kelompok
-├── RSBP_ALL_IN_ONE.cypher                              # Skrip impor Neo4j 5.26 (1.879 node, 10.769 relasi)
-├── JOBDESC.md                                          # Pembagian tugas 2 kolom per Step RSBP & panduan paralel
-├── .env.example                                        # Template konfigurasi Neo4j lokal
-├── requirements.txt                                    # Dependensi Python & Streamlit
-├── data/                                               # Output CSV bersih (clean/) & skenario sintetis (synthetic/)
-├── ontology/                                           # File ontologi Protégé (.owl) — edit estafet!
-├── neo4j/queries/                                      # Kumpulan query Cypher berparameter & visualisasi
-├── src/                                                # Modul Python (schemas.py = kontrak bersama)
-├── ui/                                                 # Prototipe antarmuka Streamlit (streamlit run ui/app.py)
-└── tests/                                              # Pengujian otomatis (30 kasus acuan, performa, jaringan, hygiene)
+Gunakan Python 3.12. Jalankan perintah berikut dari folder yang berisi README ini. Contoh memakai PowerShell Windows dan tidak membutuhkan aktivasi lingkungan.
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pytest -q
+.\.venv\Scripts\python.exe -m streamlit run ui/app.py
 ```
 
----
+Di Linux atau macOS gunakan `python3.12 -m venv .venv` lalu `source .venv/bin/activate`. Di Windows gunakan `.\.venv\Scripts\Activate.ps1` jika ingin mengaktifkan lingkungan. Setelah aktif, perintah di bawah bisa dijalankan dengan `python`. Alternatifnya, gunakan jalur Python dalam .venv seperti di atas. Jalankan `python -m pip install -r requirements.txt` untuk memasang dependensi.
 
-## Panduan Cepat Mulai Kerja untuk Setiap Anggota
+### Demo tanpa server
 
-### 1. Clone Repositori & Buat Branch Masing-Masing dari `main`
+1. Jalankan `python -m streamlit run ui/app.py` lalu buka alamat lokal yang muncul. `app.py` di akar repo juga dapat dipakai. Mode **Snapshot JSON** sudah berisi seluruh fakta untuk demo.
+2. Pilih **Prototipe aplikasi data**, batas empat, dan **A–F sesuai Tabel 2**. Mode ringkas menampilkan D dan E. Mode tahan gangguan menampilkan D, E dan F. Kembalikan ke **Semua kandidat** untuk membandingkan 1.940 kombinasi.
+3. Pada **Evaluasi dan graf**, buka jejak bukti. Masuk ke **Simulasi absensi** untuk menguji E absen dari D dan E. Python kehilangan penyedia dan cakupan turun ke 2/3. Ulangi dengan D, E dan F untuk memperoleh 3/3.
+4. Coba A dan D dengan D absen. B memulihkan SQL saja. L atau N memulihkan SQL dan pengujian. Jika L dan N tidak tersedia sejak awal, tidak ada solusi penuh dengan satu pengganti.
+5. Pilih kompetensi sendiri dari ESCO, catat alasannya dan sesuaikan penilaian sintetis. Panel **Catatan dan ekspor skenario** menyimpan salinan JSON untuk laporan. Antarmuka tidak menulis perubahan ke Neo4j.
+
+### Neo4j, ontologi dan pengujian
+
+Salin `.env.example` ke `.env` untuk konfigurasi Neo4j lokal. Gunakan Neo4j Community 5.26 dan basis data kosong khusus proyek untuk impor pertama. Jangan commit berkas .env. Pilih **satu** jalur impor.
+
+- `python -m src.neo4j_loader --import-empty` menjalankan skrip Cypher lengkap.
+- `python -m src.neo4j_loader --import-csv` membaca CSV bersih dan sintetis serta metadata, hubungan induk dan cakupan kandidat dari skrip Cypher. Pemeriksaan kesesuaian dilakukan sebelum impor.
+- `python -m src.neo4j_loader` memeriksa basis data yang sudah diimpor tanpa menulis ulang isinya. Pilih sumber Neo4j pada sidebar untuk memasukkan konfigurasi akses dan mencoba data langsung.
+
+Gunakan `python scripts/validate_ontology.py` dengan Java 21 di PATH untuk memeriksa OWL, Turtle, HermiT dan aturan SWRL. Baca [cara membuka ontologi](ontology/VALIDASI.md) serta [parameter Cypher](neo4j/queries/README.md).
+
 ```bash
-git clone https://github.com/ajizaenulm/FP-RSBP.git
-cd FP-RSBP
-git checkout -b dev/<nama>
+python -m pytest -q
+python -m scripts.evaluate_project
+python scripts/benchmark.py --repeat 30 --out docs/benchmark.md
+python -m rsbp_team search --project project:demo --mode resilient
 ```
-*(Ganti `<nama>` dengan `achmad`, `aji`, `arya`, atau `hajendra` — atau boleh juga per fitur/step, mis. `feat/<nama>-<step>`.)*
 
-### 2. Setup Environment Python
+Perintah regenerasi berikut diperlukan bila sumber berubah. Lakukan dalam urutan ini. Periksa perubahan data dan jalankan ulang seluruh pengujian setelahnya.
+
 ```bash
-python -m venv .venv
-# Windows PowerShell:
-.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
+python scripts/export_snapshot.py RSBP_ALL_IN_ONE.cypher data/snapshot.json
+python -m src.data_audit "ESCO dataset - v1.2.1 - classification - en - csv"
+python ontology/build_ontology.py
+python scripts/validate_ontology.py
 ```
 
-### 3. Setup Neo4j Community 5.26 Lokal
-1. Salin `.env.example` menjadi `.env`, lalu isi `NEO4J_PASSWORD` sesuai Neo4j lokal kamu (**jangan pernah commit `.env`**).
-2. Import basis data awal menggunakan `RSBP_ALL_IN_ONE.cypher` (lewat Neo4j Browser multi-statement editor atau `cypher-shell`):
-   ```bash
-   cypher-shell -a bolt://localhost:7687 -u neo4j -d neo4j -f RSBP_ALL_IN_ONE.cypher
-   ```
-3. Pastikan total node = **1.879** dan relasi = **10.769**, serta semua cek integritas (Blok 64) menghasilkan `violations = 0`.
+### Bukti dan pembagian modul
 
-### 4. Aturan Kerja Harian (Anti-Konflik)
+[Hasil evaluasi](docs/EVALUASI.md) · [Tangkapan layar](docs/bukti) · [Kamus dan asal data](data/clean/data_dictionary.md) · [Pengujian](tests/README.md)
+
+Modul `rsbp_team/` memuat inti pencarian, perhitungan dan CLI. Modul `src/` menyediakan fungsi untuk kontrak bersama di schemas.py, validasi data, koneksi dan simulasi Aji. Antarmuka mengirim satu snapshot yang sama ke semua tab. Tes membandingkan hasil perhitungan kedua jalur.
+
+
+## Kolaborasi
+
+### Aturan Kerja Harian (Anti-Konflik)
 1. **Jangan push langsung ke `main`.** Buat branch sendiri dari `main` (`git checkout -b dev/<nama>` atau `git checkout -b feat/<nama>-<step>`), lalu kerjakan tugasmu di sana.
 2. **Patuhi kontrak data bersama** di `src/schemas.py` agar modul Python (Step 4) dan halaman Streamlit (Step 5) bisa dikerjakan paralel.
 3. **Sebelum mulai kerja tiap sesi**, tarik pembaruan terbaru dari `main`:
@@ -75,7 +85,7 @@ pip install -r requirements.txt
    ```
 4. **Setelah selesai 1 fitur/step**, commit & push branch kamu ke GitHub, lalu buka **Pull Request ke `main`** untuk review singkat 1 teman:
    ```bash
-   git add .
+   git add -p
    git commit -m "step4: implementasi <ringkasan fitur>"
    git push -u origin dev/<nama>
    ```
