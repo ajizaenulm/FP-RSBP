@@ -1,0 +1,12 @@
+project_id,competency_uri,reason,source
+project:automation,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,Mengambil dan memeriksa data dalam basis data relasional.,Usulan untuk skenario sintetis
+project:automation,http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73,Mengotomatisasi pengujian berulang untuk mendeteksi regresi.,Usulan untuk skenario sintetis
+project:automation,http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a,Memeriksa hasil pengujian fungsi aplikasi terhadap keluaran yang diharapkan.,Usulan untuk skenario sintetis
+project:automation,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Menjalankan logika aplikasi dan mengolah data masukan.,Usulan untuk skenario sintetis
+project:data_model,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,Mengambil dan memeriksa data dalam basis data relasional.,Usulan untuk skenario sintetis
+project:data_model,http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a,Memeriksa hasil pengujian fungsi aplikasi terhadap keluaran yang diharapkan.,Usulan untuk skenario sintetis
+project:data_model,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Menjalankan logika aplikasi dan mengolah data masukan.,Usulan untuk skenario sintetis
+project:data_model,http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779,Menentukan struktur entitas dan hubungan yang dipakai aplikasi.,Usulan untuk skenario sintetis
+project:demo,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,Mengambil dan memeriksa data dalam basis data relasional.,Usulan untuk skenario sintetis
+project:demo,http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a,Memeriksa hasil pengujian fungsi aplikasi terhadap keluaran yang diharapkan.,Usulan untuk skenario sintetis
+project:demo,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Menjalankan logika aplikasi dan mengolah data masukan.,Usulan untuk skenario sintetis

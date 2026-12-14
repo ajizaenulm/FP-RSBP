@@ -1,0 +1,7 @@
+[{'name': 'Neo4j Kernel', 'versions': ['5.26.0']}]
+62 [{'totalNodes': 1879}]
+63 [{'totalRelationships': 10769}]
+64 [{'check': 'invalid_assessment_status', 'violations': 0}, {'check': 'invalid_assessment_arity', 'violations': 0}, {'check': 'duplicate_candidate_assessment', 'violations': 0}, {'check': 'invalid_team_project_count', 'violations': 0}, {'check': 'empty_project_requirements', 'violations': 0}, {'check': 'empty_team', 'violations': 0}, {'check': 'ineligible_team_member', 'violations': 0}, {'check': 'missing_or_duplicate_availability', 'violations': 0}, {'check': 'unlabelled_synthetic_assessment', 'violations': 0}]
+Pencarian Neo4j vs JSON sesuai: 96
+Kebutuhan, absensi, visualisasi dan integritas sesuai.
+Dukungan Cypher vs Python sesuai: 128 konteks. Kompetensi langsung: 1158

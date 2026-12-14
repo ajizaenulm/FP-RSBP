@@ -1,0 +1,91 @@
+case,team,absent,skill,expected,predicted
+1,A,,Python (computer programming),single,single
+1,A,,SQL,unsupported,unsupported
+1,A,,execute software tests,unsupported,unsupported
+2,B,,Python (computer programming),unsupported,unsupported
+2,B,,SQL,single,single
+2,B,,execute software tests,unsupported,unsupported
+3,C,,Python (computer programming),unsupported,unsupported
+3,C,,SQL,unsupported,unsupported
+3,C,,execute software tests,single,single
+4,D,,Python (computer programming),unsupported,unsupported
+4,D,,SQL,single,single
+4,D,,execute software tests,single,single
+5,E,,Python (computer programming),single,single
+5,E,,SQL,single,single
+5,E,,execute software tests,unsupported,unsupported
+6,F,,Python (computer programming),single,single
+6,F,,SQL,unsupported,unsupported
+6,F,,execute software tests,single,single
+7,AB,,Python (computer programming),single,single
+7,AB,,SQL,single,single
+7,AB,,execute software tests,unsupported,unsupported
+8,DE,,Python (computer programming),single,single
+8,DE,,SQL,backup,backup
+8,DE,,execute software tests,single,single
+9,DEF,,Python (computer programming),backup,backup
+9,DEF,,SQL,backup,backup
+9,DEF,,execute software tests,backup,backup
+10,DE,E,Python (computer programming),unsupported,unsupported
+10,DE,E,SQL,single,single
+10,DE,E,execute software tests,single,single
+11,DE,D,Python (computer programming),single,single
+11,DE,D,SQL,single,single
+11,DE,D,execute software tests,unsupported,unsupported
+12,DEF,E,Python (computer programming),single,single
+12,DEF,E,SQL,single,single
+12,DEF,E,execute software tests,backup,backup
+13,DEF,F,Python (computer programming),single,single
+13,DEF,F,SQL,backup,backup
+13,DEF,F,execute software tests,single,single
+14,DEF,D,Python (computer programming),backup,backup
+14,DEF,D,SQL,single,single
+14,DEF,D,execute software tests,single,single
+15,N,,Python (computer programming),single,single
+15,N,,SQL,single,single
+15,N,,execute software tests,single,single
+16,N,N,Python (computer programming),unsupported,unsupported
+16,N,N,SQL,unsupported,unsupported
+16,N,N,execute software tests,unsupported,unsupported
+17,O,,Python (computer programming),unconfirmed,unconfirmed
+17,O,,SQL,unconfirmed,unconfirmed
+17,O,,execute software tests,unconfirmed,unconfirmed
+18,AO,,Python (computer programming),single_uncertain,single_uncertain
+18,AO,,SQL,unconfirmed,unconfirmed
+18,AO,,execute software tests,unconfirmed,unconfirmed
+19,GO,,Python (computer programming),unconfirmed,unconfirmed
+19,GO,,SQL,single_uncertain,single_uncertain
+19,GO,,execute software tests,unconfirmed,unconfirmed
+20,AG,,Python (computer programming),single,single
+20,AG,,SQL,single,single
+20,AG,,execute software tests,unconfirmed,unconfirmed
+21,DG,,Python (computer programming),unsupported,unsupported
+21,DG,,SQL,backup,backup
+21,DG,,execute software tests,single_uncertain,single_uncertain
+22,EK,,Python (computer programming),single_uncertain,single_uncertain
+22,EK,,SQL,single,single
+22,EK,,execute software tests,single,single
+23,KO,,Python (computer programming),unconfirmed,unconfirmed
+23,KO,,SQL,unconfirmed,unconfirmed
+23,KO,,execute software tests,single_uncertain,single_uncertain
+24,NO,,Python (computer programming),single_uncertain,single_uncertain
+24,NO,,SQL,single_uncertain,single_uncertain
+24,NO,,execute software tests,single_uncertain,single_uncertain
+25,ABCO,,Python (computer programming),single_uncertain,single_uncertain
+25,ABCO,,SQL,single_uncertain,single_uncertain
+25,ABCO,,execute software tests,single_uncertain,single_uncertain
+26,ADN,,Python (computer programming),backup,backup
+26,ADN,,SQL,backup,backup
+26,ADN,,execute software tests,backup,backup
+27,DN,N,Python (computer programming),unsupported,unsupported
+27,DN,N,SQL,single,single
+27,DN,N,execute software tests,single,single
+28,AG,A,Python (computer programming),unsupported,unsupported
+28,AG,A,SQL,single,single
+28,AG,A,execute software tests,unconfirmed,unconfirmed
+29,FO,F,Python (computer programming),unconfirmed,unconfirmed
+29,FO,F,SQL,unconfirmed,unconfirmed
+29,FO,F,execute software tests,unconfirmed,unconfirmed
+30,DEO,,Python (computer programming),single_uncertain,single_uncertain
+30,DEO,,SQL,backup,backup
+30,DEO,,execute software tests,single_uncertain,single_uncertain

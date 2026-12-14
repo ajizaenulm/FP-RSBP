@@ -1,0 +1,11 @@
+HermiT konsisten. 18 kelas, 4 aturan SWRL
+ownsCompetency 26
+unknownOn 7
+Dukungan R3: 390
+Cakupan R4 sesuai Python: 128 konteks
+team:compact scenario:absent_E 2 2 3 SQL, execute software tests
+team:compact scenario:baseline 3 3 3 Python (computer programming), SQL, execute software tests
+team:resilient scenario:absent_E 3 3 3 Python (computer programming), SQL, execute software tests
+team:resilient scenario:baseline 3 3 3 Python (computer programming), SQL, execute software tests
+Pelanggaran terdeteksi: disjoint
+Pelanggaran terdeteksi: functional

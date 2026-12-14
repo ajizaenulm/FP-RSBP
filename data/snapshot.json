@@ -1,0 +1,648 @@
+{
+ "source": "RSBP_ALL_IN_ONE.cypher (ESCO 1.2.1 en + fixture sintetis)",
+ "synthetic_note": "Kandidat, penilaian, proyek, tim, dan ketersediaan bersifat sintetis.",
+ "candidates": {
+  "A": "Kandidat A",
+  "B": "Kandidat B",
+  "C": "Kandidat C",
+  "D": "Kandidat D",
+  "E": "Kandidat E",
+  "F": "Kandidat F",
+  "G": "Kandidat G",
+  "H": "Kandidat H",
+  "I": "Kandidat I",
+  "J": "Kandidat J",
+  "K": "Kandidat K",
+  "L": "Kandidat L",
+  "M": "Kandidat M",
+  "N": "Kandidat N",
+  "O": "Kandidat O"
+ },
+ "competencies": {
+  "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742": "SQL",
+  "http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73": "develop automated software tests",
+  "http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a": "execute software tests",
+  "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d": "Python (computer programming)",
+  "http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779": "create data models"
+ },
+ "assessments": [
+  {
+   "candidate": "A",
+   "competency": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+   "status": "developing"
+  },
+  {
+   "candidate": "A",
+   "competency": "http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73",
+   "status": "developing"
+  },
+  {
+   "candidate": "A",
+   "competency": "http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a",
+   "status": "developing"
+  },
+  {
+   "candidate": "A",
+   "competency": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+   "status": "owned"
+  },
+  {
+   "candidate": "A",
+   "competency": "http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779",
+   "status": "developing"
+  },
+  {
+   "candidate": "B",
+   "competency": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+   "status": "owned"
+  },
+  {
+   "candidate": "B",
+   "competency": "http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73",
+   "status": "developing"
+  },
+  {
+   "candidate": "B",
+   "competency": "http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a",
+   "status": "developing"
+  },
+  {
+   "candidate": "B",
+   "competency": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+   "status": "developing"
+  },
+  {
+   "candidate": "B",
+   "competency": "http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779",
+   "status": "developing"
+  },
+  {
+   "candidate": "C",
+   "competency": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+   "status": "developing"
+  },
+  {
+   "candidate": "C",
+   "competency": "http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73",
+   "status": "developing"
+  },
+  {
+   "candidate": "C",
+   "competency": "http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a",
+   "status": "owned"
+  },
+  {
+   "candidate": "C",
+   "competency": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+   "status": "developing"
+  },
+  {
+   "candidate": "C",
+   "competency": "http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779",
+   "status": "developing"
+  },
+  {
+   "candidate": "D",
+   "competency": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+   "status": "owned"
+  },
+  {
+   "candidate": "D",
+   "competency": "http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73",
+   "status": "developing"
+  },
+  {
+   "candidate": "D",
+   "competency": "http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a",
+   "status": "owned"
+  },
+  {
+   "candidate": "D",
+   "competency": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+   "status": "developing"
+  },
+  {
+   "candidate": "D",
+   "competency": "http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779",
+   "status": "developing"
+  },
+  {
+   "candidate": "E",
+   "competency": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+   "status": "owned"
+  },
+  {
+   "candidate": "E",
+   "competency": "http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73",
+   "status": "developing"
+  },
+  {
+   "candidate": "E",
+   "competency": "http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a",
+   "status": "developing"
+  },
+  {
+   "candidate": "E",
+   "competency": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+   "status": "owned"
+  },
+  {
+   "candidate": "E",
+   "competency": "http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779",
+   "status": "developing"
+  },
+  {
+   "candidate": "F",
+   "competency": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+   "status": "developing"
+  },
+  {
+   "candidate": "F",
+   "competency": "http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73",
+   "status": "developing"
+  },
+  {
+   "candidate": "F",
+   "competency": "http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a",
+   "status": "owned"
+  },
+  {
+   "candidate": "F",
+   "competency": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+   "status": "owned"
+  },
+  {
+   "candidate": "F",
+   "competency": "http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779",
+   "status": "developing"
+  },
+  {
+   "candidate": "G",
+   "competency": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+   "status": "owned"
+  },
+  {
+   "candidate": "G",
+   "competency": "http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73",
+   "status": "developing"
+  },
+  {
+   "candidate": "G",
+   "competency": "http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a",
+   "status": "unknown"
+  },
+  {
+   "candidate": "G",
+   "competency": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+   "status": "developing"
+  },
+  {
+   "candidate": "G",
+   "competency": "http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779",
+   "status": "developing"
+  },
+  {
+   "candidate": "H",
+   "competency": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+   "status": "developing"
+  },
+  {
+   "candidate": "H",
+   "competency": "http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73",
+   "status": "owned"
+  },
+  {
+   "candidate": "H",
+   "competency": "http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a",
+   "status": "developing"
+  },
+  {
+   "candidate": "H",
+   "competency": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+   "status": "owned"
+  },
+  {
+   "candidate": "H",
+   "competency": "http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779",
+   "status": "developing"
+  },
+  {
+   "candidate": "I",
+   "competency": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+   "status": "owned"
+  },
+  {
+   "candidate": "I",
+   "competency": "http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73",
+   "status": "developing"
+  },
+  {
+   "candidate": "I",
+   "competency": "http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a",
+   "status": "developing"
+  },
+  {
+   "candidate": "I",
+   "competency": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+   "status": "developing"
+  },
+  {
+   "candidate": "I",
+   "competency": "http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779",
+   "status": "owned"
+  },
+  {
+   "candidate": "J",
+   "competency": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+   "status": "developing"
+  },
+  {
+   "candidate": "J",
+   "competency": "http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73",
+   "status": "owned"
+  },
+  {
+   "candidate": "J",
+   "competency": "http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a",
+   "status": "owned"
+  },
+  {
+   "candidate": "J",
+   "competency": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+   "status": "developing"
+  },
+  {
+   "candidate": "J",
+   "competency": "http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779",
+   "status": "developing"
+  },
+  {
+   "candidate": "K",
+   "competency": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+   "status": "developing"
+  },
+  {
+   "candidate": "K",
+   "competency": "http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73",
+   "status": "developing"
+  },
+  {
+   "candidate": "K",
+   "competency": "http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a",
+   "status": "owned"
+  },
+  {
+   "candidate": "K",
+   "competency": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+   "status": "unknown"
+  },
+  {
+   "candidate": "K",
+   "competency": "http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779",
+   "status": "owned"
+  },
+  {
+   "candidate": "L",
+   "competency": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+   "status": "owned"
+  },
+  {
+   "candidate": "L",
+   "competency": "http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73",
+   "status": "owned"
+  },
+  {
+   "candidate": "L",
+   "competency": "http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a",
+   "status": "owned"
+  },
+  {
+   "candidate": "L",
+   "competency": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+   "status": "developing"
+  },
+  {
+   "candidate": "L",
+   "competency": "http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779",
+   "status": "developing"
+  },
+  {
+   "candidate": "M",
+   "competency": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+   "status": "developing"
+  },
+  {
+   "candidate": "M",
+   "competency": "http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73",
+   "status": "developing"
+  },
+  {
+   "candidate": "M",
+   "competency": "http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a",
+   "status": "developing"
+  },
+  {
+   "candidate": "M",
+   "competency": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+   "status": "owned"
+  },
+  {
+   "candidate": "M",
+   "competency": "http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779",
+   "status": "owned"
+  },
+  {
+   "candidate": "N",
+   "competency": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+   "status": "owned"
+  },
+  {
+   "candidate": "N",
+   "competency": "http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73",
+   "status": "developing"
+  },
+  {
+   "candidate": "N",
+   "competency": "http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a",
+   "status": "owned"
+  },
+  {
+   "candidate": "N",
+   "competency": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+   "status": "owned"
+  },
+  {
+   "candidate": "N",
+   "competency": "http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779",
+   "status": "developing"
+  },
+  {
+   "candidate": "O",
+   "competency": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+   "status": "unknown"
+  },
+  {
+   "candidate": "O",
+   "competency": "http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73",
+   "status": "unknown"
+  },
+  {
+   "candidate": "O",
+   "competency": "http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a",
+   "status": "unknown"
+  },
+  {
+   "candidate": "O",
+   "competency": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+   "status": "unknown"
+  },
+  {
+   "candidate": "O",
+   "competency": "http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779",
+   "status": "unknown"
+  }
+ ],
+ "projects": {
+  "project:automation": {
+   "name": "Pengujian otomatis aplikasi data",
+   "requires": [
+    "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+    "http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73",
+    "http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a",
+    "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d"
+   ],
+   "eligible": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O"
+   ]
+  },
+  "project:data_model": {
+   "name": "Pemodelan dan pengujian aplikasi data",
+   "requires": [
+    "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+    "http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a",
+    "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+    "http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779"
+   ],
+   "eligible": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O"
+   ]
+  },
+  "project:demo": {
+   "name": "Prototipe aplikasi data",
+   "requires": [
+    "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+    "http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a",
+    "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d"
+   ],
+   "eligible": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O"
+   ]
+  }
+ },
+ "teams": {
+  "team:compact": {
+   "name": "Tim ringkas contoh proposal",
+   "project": "project:demo",
+   "members": [
+    "D",
+    "E"
+   ]
+  },
+  "team:data_model": {
+   "name": "Tim proyek pemodelan data",
+   "project": "project:data_model",
+   "members": [
+    "H",
+    "I",
+    "J"
+   ]
+  },
+  "team:extended": {
+   "name": "Tim proyek pengujian otomatis",
+   "project": "project:automation",
+   "members": [
+    "H",
+    "I",
+    "J"
+   ]
+  },
+  "team:gap": {
+   "name": "Tim dengan kebutuhan belum terpenuhi",
+   "project": "project:demo",
+   "members": [
+    "A",
+    "B"
+   ]
+  },
+  "team:resilient": {
+   "name": "Tim dengan dukungan berulang",
+   "project": "project:demo",
+   "members": [
+    "D",
+    "E",
+    "F"
+   ]
+  },
+  "team:single": {
+   "name": "Satu kandidat mencakup semua kebutuhan",
+   "project": "project:demo",
+   "members": [
+    "N"
+   ]
+  },
+  "team:uncertain": {
+   "name": "Tim dengan penilaian belum lengkap",
+   "project": "project:demo",
+   "members": [
+    "A",
+    "G"
+   ]
+  },
+  "team:unknown": {
+   "name": "Tim dengan semua penilaian belum diketahui",
+   "project": "project:demo",
+   "members": [
+    "O"
+   ]
+  }
+ },
+ "scenarios": {
+  "scenario:absent_A": {
+   "name": "Kandidat A absen",
+   "unavailable": [
+    "A"
+   ]
+  },
+  "scenario:absent_B": {
+   "name": "Kandidat B absen",
+   "unavailable": [
+    "B"
+   ]
+  },
+  "scenario:absent_C": {
+   "name": "Kandidat C absen",
+   "unavailable": [
+    "C"
+   ]
+  },
+  "scenario:absent_D": {
+   "name": "Kandidat D absen",
+   "unavailable": [
+    "D"
+   ]
+  },
+  "scenario:absent_E": {
+   "name": "Kandidat E absen",
+   "unavailable": [
+    "E"
+   ]
+  },
+  "scenario:absent_F": {
+   "name": "Kandidat F absen",
+   "unavailable": [
+    "F"
+   ]
+  },
+  "scenario:absent_G": {
+   "name": "Kandidat G absen",
+   "unavailable": [
+    "G"
+   ]
+  },
+  "scenario:absent_H": {
+   "name": "Kandidat H absen",
+   "unavailable": [
+    "H"
+   ]
+  },
+  "scenario:absent_I": {
+   "name": "Kandidat I absen",
+   "unavailable": [
+    "I"
+   ]
+  },
+  "scenario:absent_J": {
+   "name": "Kandidat J absen",
+   "unavailable": [
+    "J"
+   ]
+  },
+  "scenario:absent_K": {
+   "name": "Kandidat K absen",
+   "unavailable": [
+    "K"
+   ]
+  },
+  "scenario:absent_L": {
+   "name": "Kandidat L absen",
+   "unavailable": [
+    "L"
+   ]
+  },
+  "scenario:absent_M": {
+   "name": "Kandidat M absen",
+   "unavailable": [
+    "M"
+   ]
+  },
+  "scenario:absent_N": {
+   "name": "Kandidat N absen",
+   "unavailable": [
+    "N"
+   ]
+  },
+  "scenario:absent_O": {
+   "name": "Kandidat O absen",
+   "unavailable": [
+    "O"
+   ]
+  },
+  "scenario:baseline": {
+   "name": "Semua tersedia",
+   "unavailable": []
+  }
+ },
+ "availability_complete": true
+}

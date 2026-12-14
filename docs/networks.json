@@ -1,0 +1,2591 @@
+[
+  {
+    "tim": "team:compact",
+    "skenario": "scenario:absent_A",
+    "W": "2/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 4,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2
+    },
+    "tunggal": 2,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:compact",
+    "skenario": "scenario:absent_B",
+    "W": "2/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 4,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2
+    },
+    "tunggal": 2,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:compact",
+    "skenario": "scenario:absent_C",
+    "W": "2/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 4,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2
+    },
+    "tunggal": 2,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:compact",
+    "skenario": "scenario:absent_D",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 2,
+    "komponen": 2,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "E": 2
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:compact",
+    "skenario": "scenario:absent_E",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 2,
+    "komponen": 2,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 0
+    },
+    "derajat_anggota": {
+      "D": 2
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:compact",
+    "skenario": "scenario:absent_F",
+    "W": "2/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 4,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2
+    },
+    "tunggal": 2,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:compact",
+    "skenario": "scenario:absent_G",
+    "W": "2/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 4,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2
+    },
+    "tunggal": 2,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:compact",
+    "skenario": "scenario:absent_H",
+    "W": "2/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 4,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2
+    },
+    "tunggal": 2,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:compact",
+    "skenario": "scenario:absent_I",
+    "W": "2/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 4,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2
+    },
+    "tunggal": 2,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:compact",
+    "skenario": "scenario:absent_J",
+    "W": "2/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 4,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2
+    },
+    "tunggal": 2,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:compact",
+    "skenario": "scenario:absent_K",
+    "W": "2/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 4,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2
+    },
+    "tunggal": 2,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:compact",
+    "skenario": "scenario:absent_L",
+    "W": "2/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 4,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2
+    },
+    "tunggal": 2,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:compact",
+    "skenario": "scenario:absent_M",
+    "W": "2/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 4,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2
+    },
+    "tunggal": 2,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:compact",
+    "skenario": "scenario:absent_N",
+    "W": "2/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 4,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2
+    },
+    "tunggal": 2,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:compact",
+    "skenario": "scenario:absent_O",
+    "W": "2/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 4,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2
+    },
+    "tunggal": 2,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:compact",
+    "skenario": "scenario:baseline",
+    "W": "2/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 4,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2
+    },
+    "tunggal": 2,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:data_model",
+    "skenario": "scenario:absent_A",
+    "W": "1/2",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 4,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1,
+      "create data models": 1
+    },
+    "derajat_anggota": {
+      "H": 1,
+      "I": 2,
+      "J": 1
+    },
+    "tunggal": 4,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:data_model",
+    "skenario": "scenario:absent_B",
+    "W": "1/2",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 4,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1,
+      "create data models": 1
+    },
+    "derajat_anggota": {
+      "H": 1,
+      "I": 2,
+      "J": 1
+    },
+    "tunggal": 4,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:data_model",
+    "skenario": "scenario:absent_C",
+    "W": "1/2",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 4,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1,
+      "create data models": 1
+    },
+    "derajat_anggota": {
+      "H": 1,
+      "I": 2,
+      "J": 1
+    },
+    "tunggal": 4,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:data_model",
+    "skenario": "scenario:absent_D",
+    "W": "1/2",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 4,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1,
+      "create data models": 1
+    },
+    "derajat_anggota": {
+      "H": 1,
+      "I": 2,
+      "J": 1
+    },
+    "tunggal": 4,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:data_model",
+    "skenario": "scenario:absent_E",
+    "W": "1/2",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 4,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1,
+      "create data models": 1
+    },
+    "derajat_anggota": {
+      "H": 1,
+      "I": 2,
+      "J": 1
+    },
+    "tunggal": 4,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:data_model",
+    "skenario": "scenario:absent_F",
+    "W": "1/2",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 4,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1,
+      "create data models": 1
+    },
+    "derajat_anggota": {
+      "H": 1,
+      "I": 2,
+      "J": 1
+    },
+    "tunggal": 4,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:data_model",
+    "skenario": "scenario:absent_G",
+    "W": "1/2",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 4,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1,
+      "create data models": 1
+    },
+    "derajat_anggota": {
+      "H": 1,
+      "I": 2,
+      "J": 1
+    },
+    "tunggal": 4,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:data_model",
+    "skenario": "scenario:absent_H",
+    "W": "1/4",
+    "anggota_aktif": 2,
+    "simpul": 6,
+    "relasi": 3,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 0,
+      "create data models": 1
+    },
+    "derajat_anggota": {
+      "I": 2,
+      "J": 1
+    },
+    "tunggal": 3,
+    "cakupan": "3/4"
+  },
+  {
+    "tim": "team:data_model",
+    "skenario": "scenario:absent_I",
+    "W": "1/4",
+    "anggota_aktif": 2,
+    "simpul": 6,
+    "relasi": 2,
+    "komponen": 4,
+    "derajat_penyedia": {
+      "SQL": 0,
+      "execute software tests": 1,
+      "Python (computer programming)": 1,
+      "create data models": 0
+    },
+    "derajat_anggota": {
+      "H": 1,
+      "J": 1
+    },
+    "tunggal": 2,
+    "cakupan": "1/2"
+  },
+  {
+    "tim": "team:data_model",
+    "skenario": "scenario:absent_J",
+    "W": "1/4",
+    "anggota_aktif": 2,
+    "simpul": 6,
+    "relasi": 3,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1,
+      "create data models": 1
+    },
+    "derajat_anggota": {
+      "H": 1,
+      "I": 2
+    },
+    "tunggal": 3,
+    "cakupan": "3/4"
+  },
+  {
+    "tim": "team:data_model",
+    "skenario": "scenario:absent_K",
+    "W": "1/2",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 4,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1,
+      "create data models": 1
+    },
+    "derajat_anggota": {
+      "H": 1,
+      "I": 2,
+      "J": 1
+    },
+    "tunggal": 4,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:data_model",
+    "skenario": "scenario:absent_L",
+    "W": "1/2",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 4,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1,
+      "create data models": 1
+    },
+    "derajat_anggota": {
+      "H": 1,
+      "I": 2,
+      "J": 1
+    },
+    "tunggal": 4,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:data_model",
+    "skenario": "scenario:absent_M",
+    "W": "1/2",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 4,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1,
+      "create data models": 1
+    },
+    "derajat_anggota": {
+      "H": 1,
+      "I": 2,
+      "J": 1
+    },
+    "tunggal": 4,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:data_model",
+    "skenario": "scenario:absent_N",
+    "W": "1/2",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 4,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1,
+      "create data models": 1
+    },
+    "derajat_anggota": {
+      "H": 1,
+      "I": 2,
+      "J": 1
+    },
+    "tunggal": 4,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:data_model",
+    "skenario": "scenario:absent_O",
+    "W": "1/2",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 4,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1,
+      "create data models": 1
+    },
+    "derajat_anggota": {
+      "H": 1,
+      "I": 2,
+      "J": 1
+    },
+    "tunggal": 4,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:data_model",
+    "skenario": "scenario:baseline",
+    "W": "1/2",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 4,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1,
+      "create data models": 1
+    },
+    "derajat_anggota": {
+      "H": 1,
+      "I": 2,
+      "J": 1
+    },
+    "tunggal": 4,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:extended",
+    "skenario": "scenario:absent_A",
+    "W": "3/4",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 5,
+    "komponen": 2,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "develop automated software tests": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "H": 2,
+      "I": 1,
+      "J": 2
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:extended",
+    "skenario": "scenario:absent_B",
+    "W": "3/4",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 5,
+    "komponen": 2,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "develop automated software tests": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "H": 2,
+      "I": 1,
+      "J": 2
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:extended",
+    "skenario": "scenario:absent_C",
+    "W": "3/4",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 5,
+    "komponen": 2,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "develop automated software tests": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "H": 2,
+      "I": 1,
+      "J": 2
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:extended",
+    "skenario": "scenario:absent_D",
+    "W": "3/4",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 5,
+    "komponen": 2,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "develop automated software tests": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "H": 2,
+      "I": 1,
+      "J": 2
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:extended",
+    "skenario": "scenario:absent_E",
+    "W": "3/4",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 5,
+    "komponen": 2,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "develop automated software tests": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "H": 2,
+      "I": 1,
+      "J": 2
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:extended",
+    "skenario": "scenario:absent_F",
+    "W": "3/4",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 5,
+    "komponen": 2,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "develop automated software tests": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "H": 2,
+      "I": 1,
+      "J": 2
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:extended",
+    "skenario": "scenario:absent_G",
+    "W": "3/4",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 5,
+    "komponen": 2,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "develop automated software tests": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "H": 2,
+      "I": 1,
+      "J": 2
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:extended",
+    "skenario": "scenario:absent_H",
+    "W": "1/4",
+    "anggota_aktif": 2,
+    "simpul": 6,
+    "relasi": 3,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "develop automated software tests": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 0
+    },
+    "derajat_anggota": {
+      "I": 1,
+      "J": 2
+    },
+    "tunggal": 3,
+    "cakupan": "3/4"
+  },
+  {
+    "tim": "team:extended",
+    "skenario": "scenario:absent_I",
+    "W": "1/2",
+    "anggota_aktif": 2,
+    "simpul": 6,
+    "relasi": 4,
+    "komponen": 2,
+    "derajat_penyedia": {
+      "SQL": 0,
+      "develop automated software tests": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "H": 2,
+      "J": 2
+    },
+    "tunggal": 2,
+    "cakupan": "3/4"
+  },
+  {
+    "tim": "team:extended",
+    "skenario": "scenario:absent_J",
+    "W": "1/4",
+    "anggota_aktif": 2,
+    "simpul": 6,
+    "relasi": 3,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "develop automated software tests": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "H": 2,
+      "I": 1
+    },
+    "tunggal": 3,
+    "cakupan": "3/4"
+  },
+  {
+    "tim": "team:extended",
+    "skenario": "scenario:absent_K",
+    "W": "3/4",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 5,
+    "komponen": 2,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "develop automated software tests": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "H": 2,
+      "I": 1,
+      "J": 2
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:extended",
+    "skenario": "scenario:absent_L",
+    "W": "3/4",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 5,
+    "komponen": 2,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "develop automated software tests": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "H": 2,
+      "I": 1,
+      "J": 2
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:extended",
+    "skenario": "scenario:absent_M",
+    "W": "3/4",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 5,
+    "komponen": 2,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "develop automated software tests": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "H": 2,
+      "I": 1,
+      "J": 2
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:extended",
+    "skenario": "scenario:absent_N",
+    "W": "3/4",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 5,
+    "komponen": 2,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "develop automated software tests": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "H": 2,
+      "I": 1,
+      "J": 2
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:extended",
+    "skenario": "scenario:absent_O",
+    "W": "3/4",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 5,
+    "komponen": 2,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "develop automated software tests": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "H": 2,
+      "I": 1,
+      "J": 2
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:extended",
+    "skenario": "scenario:baseline",
+    "W": "3/4",
+    "anggota_aktif": 3,
+    "simpul": 7,
+    "relasi": 5,
+    "komponen": 2,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "develop automated software tests": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "H": 2,
+      "I": 1,
+      "J": 2
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:gap",
+    "skenario": "scenario:absent_A",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 1,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 0
+    },
+    "derajat_anggota": {
+      "B": 1
+    },
+    "tunggal": 1,
+    "cakupan": "1/3"
+  },
+  {
+    "tim": "team:gap",
+    "skenario": "scenario:absent_B",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 1,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 0,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1
+    },
+    "tunggal": 1,
+    "cakupan": "1/3"
+  },
+  {
+    "tim": "team:gap",
+    "skenario": "scenario:absent_C",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "B": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:gap",
+    "skenario": "scenario:absent_D",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "B": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:gap",
+    "skenario": "scenario:absent_E",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "B": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:gap",
+    "skenario": "scenario:absent_F",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "B": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:gap",
+    "skenario": "scenario:absent_G",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "B": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:gap",
+    "skenario": "scenario:absent_H",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "B": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:gap",
+    "skenario": "scenario:absent_I",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "B": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:gap",
+    "skenario": "scenario:absent_J",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "B": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:gap",
+    "skenario": "scenario:absent_K",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "B": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:gap",
+    "skenario": "scenario:absent_L",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "B": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:gap",
+    "skenario": "scenario:absent_M",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "B": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:gap",
+    "skenario": "scenario:absent_N",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "B": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:gap",
+    "skenario": "scenario:absent_O",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "B": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:gap",
+    "skenario": "scenario:baseline",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "B": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:resilient",
+    "skenario": "scenario:absent_A",
+    "W": "1",
+    "anggota_aktif": 3,
+    "simpul": 6,
+    "relasi": 6,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 2,
+      "Python (computer programming)": 2
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2,
+      "F": 2
+    },
+    "tunggal": 0,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:resilient",
+    "skenario": "scenario:absent_B",
+    "W": "1",
+    "anggota_aktif": 3,
+    "simpul": 6,
+    "relasi": 6,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 2,
+      "Python (computer programming)": 2
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2,
+      "F": 2
+    },
+    "tunggal": 0,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:resilient",
+    "skenario": "scenario:absent_C",
+    "W": "1",
+    "anggota_aktif": 3,
+    "simpul": 6,
+    "relasi": 6,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 2,
+      "Python (computer programming)": 2
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2,
+      "F": 2
+    },
+    "tunggal": 0,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:resilient",
+    "skenario": "scenario:absent_D",
+    "W": "2/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 4,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 2
+    },
+    "derajat_anggota": {
+      "E": 2,
+      "F": 2
+    },
+    "tunggal": 2,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:resilient",
+    "skenario": "scenario:absent_E",
+    "W": "2/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 4,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 2,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "F": 2
+    },
+    "tunggal": 2,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:resilient",
+    "skenario": "scenario:absent_F",
+    "W": "2/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 4,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2
+    },
+    "tunggal": 2,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:resilient",
+    "skenario": "scenario:absent_G",
+    "W": "1",
+    "anggota_aktif": 3,
+    "simpul": 6,
+    "relasi": 6,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 2,
+      "Python (computer programming)": 2
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2,
+      "F": 2
+    },
+    "tunggal": 0,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:resilient",
+    "skenario": "scenario:absent_H",
+    "W": "1",
+    "anggota_aktif": 3,
+    "simpul": 6,
+    "relasi": 6,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 2,
+      "Python (computer programming)": 2
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2,
+      "F": 2
+    },
+    "tunggal": 0,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:resilient",
+    "skenario": "scenario:absent_I",
+    "W": "1",
+    "anggota_aktif": 3,
+    "simpul": 6,
+    "relasi": 6,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 2,
+      "Python (computer programming)": 2
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2,
+      "F": 2
+    },
+    "tunggal": 0,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:resilient",
+    "skenario": "scenario:absent_J",
+    "W": "1",
+    "anggota_aktif": 3,
+    "simpul": 6,
+    "relasi": 6,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 2,
+      "Python (computer programming)": 2
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2,
+      "F": 2
+    },
+    "tunggal": 0,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:resilient",
+    "skenario": "scenario:absent_K",
+    "W": "1",
+    "anggota_aktif": 3,
+    "simpul": 6,
+    "relasi": 6,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 2,
+      "Python (computer programming)": 2
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2,
+      "F": 2
+    },
+    "tunggal": 0,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:resilient",
+    "skenario": "scenario:absent_L",
+    "W": "1",
+    "anggota_aktif": 3,
+    "simpul": 6,
+    "relasi": 6,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 2,
+      "Python (computer programming)": 2
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2,
+      "F": 2
+    },
+    "tunggal": 0,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:resilient",
+    "skenario": "scenario:absent_M",
+    "W": "1",
+    "anggota_aktif": 3,
+    "simpul": 6,
+    "relasi": 6,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 2,
+      "Python (computer programming)": 2
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2,
+      "F": 2
+    },
+    "tunggal": 0,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:resilient",
+    "skenario": "scenario:absent_N",
+    "W": "1",
+    "anggota_aktif": 3,
+    "simpul": 6,
+    "relasi": 6,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 2,
+      "Python (computer programming)": 2
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2,
+      "F": 2
+    },
+    "tunggal": 0,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:resilient",
+    "skenario": "scenario:absent_O",
+    "W": "1",
+    "anggota_aktif": 3,
+    "simpul": 6,
+    "relasi": 6,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 2,
+      "Python (computer programming)": 2
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2,
+      "F": 2
+    },
+    "tunggal": 0,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:resilient",
+    "skenario": "scenario:baseline",
+    "W": "1",
+    "anggota_aktif": 3,
+    "simpul": 6,
+    "relasi": 6,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 2,
+      "execute software tests": 2,
+      "Python (computer programming)": 2
+    },
+    "derajat_anggota": {
+      "D": 2,
+      "E": 2,
+      "F": 2
+    },
+    "tunggal": 0,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:single",
+    "skenario": "scenario:absent_A",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 3,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "N": 3
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:single",
+    "skenario": "scenario:absent_B",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 3,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "N": 3
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:single",
+    "skenario": "scenario:absent_C",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 3,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "N": 3
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:single",
+    "skenario": "scenario:absent_D",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 3,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "N": 3
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:single",
+    "skenario": "scenario:absent_E",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 3,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "N": 3
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:single",
+    "skenario": "scenario:absent_F",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 3,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "N": 3
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:single",
+    "skenario": "scenario:absent_G",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 3,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "N": 3
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:single",
+    "skenario": "scenario:absent_H",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 3,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "N": 3
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:single",
+    "skenario": "scenario:absent_I",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 3,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "N": 3
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:single",
+    "skenario": "scenario:absent_J",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 3,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "N": 3
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:single",
+    "skenario": "scenario:absent_K",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 3,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "N": 3
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:single",
+    "skenario": "scenario:absent_L",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 3,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "N": 3
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:single",
+    "skenario": "scenario:absent_M",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 3,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "N": 3
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:single",
+    "skenario": "scenario:absent_N",
+    "W": "0",
+    "anggota_aktif": 0,
+    "simpul": 3,
+    "relasi": 0,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 0,
+      "execute software tests": 0,
+      "Python (computer programming)": 0
+    },
+    "derajat_anggota": {},
+    "tunggal": 0,
+    "cakupan": "0"
+  },
+  {
+    "tim": "team:single",
+    "skenario": "scenario:absent_O",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 3,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "N": 3
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:single",
+    "skenario": "scenario:baseline",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 3,
+    "komponen": 1,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 1,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "N": 3
+    },
+    "tunggal": 3,
+    "cakupan": "1"
+  },
+  {
+    "tim": "team:uncertain",
+    "skenario": "scenario:absent_A",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 1,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 0
+    },
+    "derajat_anggota": {
+      "G": 1
+    },
+    "tunggal": 1,
+    "cakupan": "1/3"
+  },
+  {
+    "tim": "team:uncertain",
+    "skenario": "scenario:absent_B",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "G": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:uncertain",
+    "skenario": "scenario:absent_C",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "G": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:uncertain",
+    "skenario": "scenario:absent_D",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "G": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:uncertain",
+    "skenario": "scenario:absent_E",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "G": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:uncertain",
+    "skenario": "scenario:absent_F",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "G": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:uncertain",
+    "skenario": "scenario:absent_G",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 1,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 0,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1
+    },
+    "tunggal": 1,
+    "cakupan": "1/3"
+  },
+  {
+    "tim": "team:uncertain",
+    "skenario": "scenario:absent_H",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "G": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:uncertain",
+    "skenario": "scenario:absent_I",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "G": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:uncertain",
+    "skenario": "scenario:absent_J",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "G": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:uncertain",
+    "skenario": "scenario:absent_K",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "G": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:uncertain",
+    "skenario": "scenario:absent_L",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "G": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:uncertain",
+    "skenario": "scenario:absent_M",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "G": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:uncertain",
+    "skenario": "scenario:absent_N",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "G": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:uncertain",
+    "skenario": "scenario:absent_O",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "G": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:uncertain",
+    "skenario": "scenario:baseline",
+    "W": "1/3",
+    "anggota_aktif": 2,
+    "simpul": 5,
+    "relasi": 2,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 1,
+      "execute software tests": 0,
+      "Python (computer programming)": 1
+    },
+    "derajat_anggota": {
+      "A": 1,
+      "G": 1
+    },
+    "tunggal": 2,
+    "cakupan": "2/3"
+  },
+  {
+    "tim": "team:unknown",
+    "skenario": "scenario:absent_A",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 0,
+    "komponen": 4,
+    "derajat_penyedia": {
+      "SQL": 0,
+      "execute software tests": 0,
+      "Python (computer programming)": 0
+    },
+    "derajat_anggota": {
+      "O": 0
+    },
+    "tunggal": 0,
+    "cakupan": "0"
+  },
+  {
+    "tim": "team:unknown",
+    "skenario": "scenario:absent_B",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 0,
+    "komponen": 4,
+    "derajat_penyedia": {
+      "SQL": 0,
+      "execute software tests": 0,
+      "Python (computer programming)": 0
+    },
+    "derajat_anggota": {
+      "O": 0
+    },
+    "tunggal": 0,
+    "cakupan": "0"
+  },
+  {
+    "tim": "team:unknown",
+    "skenario": "scenario:absent_C",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 0,
+    "komponen": 4,
+    "derajat_penyedia": {
+      "SQL": 0,
+      "execute software tests": 0,
+      "Python (computer programming)": 0
+    },
+    "derajat_anggota": {
+      "O": 0
+    },
+    "tunggal": 0,
+    "cakupan": "0"
+  },
+  {
+    "tim": "team:unknown",
+    "skenario": "scenario:absent_D",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 0,
+    "komponen": 4,
+    "derajat_penyedia": {
+      "SQL": 0,
+      "execute software tests": 0,
+      "Python (computer programming)": 0
+    },
+    "derajat_anggota": {
+      "O": 0
+    },
+    "tunggal": 0,
+    "cakupan": "0"
+  },
+  {
+    "tim": "team:unknown",
+    "skenario": "scenario:absent_E",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 0,
+    "komponen": 4,
+    "derajat_penyedia": {
+      "SQL": 0,
+      "execute software tests": 0,
+      "Python (computer programming)": 0
+    },
+    "derajat_anggota": {
+      "O": 0
+    },
+    "tunggal": 0,
+    "cakupan": "0"
+  },
+  {
+    "tim": "team:unknown",
+    "skenario": "scenario:absent_F",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 0,
+    "komponen": 4,
+    "derajat_penyedia": {
+      "SQL": 0,
+      "execute software tests": 0,
+      "Python (computer programming)": 0
+    },
+    "derajat_anggota": {
+      "O": 0
+    },
+    "tunggal": 0,
+    "cakupan": "0"
+  },
+  {
+    "tim": "team:unknown",
+    "skenario": "scenario:absent_G",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 0,
+    "komponen": 4,
+    "derajat_penyedia": {
+      "SQL": 0,
+      "execute software tests": 0,
+      "Python (computer programming)": 0
+    },
+    "derajat_anggota": {
+      "O": 0
+    },
+    "tunggal": 0,
+    "cakupan": "0"
+  },
+  {
+    "tim": "team:unknown",
+    "skenario": "scenario:absent_H",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 0,
+    "komponen": 4,
+    "derajat_penyedia": {
+      "SQL": 0,
+      "execute software tests": 0,
+      "Python (computer programming)": 0
+    },
+    "derajat_anggota": {
+      "O": 0
+    },
+    "tunggal": 0,
+    "cakupan": "0"
+  },
+  {
+    "tim": "team:unknown",
+    "skenario": "scenario:absent_I",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 0,
+    "komponen": 4,
+    "derajat_penyedia": {
+      "SQL": 0,
+      "execute software tests": 0,
+      "Python (computer programming)": 0
+    },
+    "derajat_anggota": {
+      "O": 0
+    },
+    "tunggal": 0,
+    "cakupan": "0"
+  },
+  {
+    "tim": "team:unknown",
+    "skenario": "scenario:absent_J",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 0,
+    "komponen": 4,
+    "derajat_penyedia": {
+      "SQL": 0,
+      "execute software tests": 0,
+      "Python (computer programming)": 0
+    },
+    "derajat_anggota": {
+      "O": 0
+    },
+    "tunggal": 0,
+    "cakupan": "0"
+  },
+  {
+    "tim": "team:unknown",
+    "skenario": "scenario:absent_K",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 0,
+    "komponen": 4,
+    "derajat_penyedia": {
+      "SQL": 0,
+      "execute software tests": 0,
+      "Python (computer programming)": 0
+    },
+    "derajat_anggota": {
+      "O": 0
+    },
+    "tunggal": 0,
+    "cakupan": "0"
+  },
+  {
+    "tim": "team:unknown",
+    "skenario": "scenario:absent_L",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 0,
+    "komponen": 4,
+    "derajat_penyedia": {
+      "SQL": 0,
+      "execute software tests": 0,
+      "Python (computer programming)": 0
+    },
+    "derajat_anggota": {
+      "O": 0
+    },
+    "tunggal": 0,
+    "cakupan": "0"
+  },
+  {
+    "tim": "team:unknown",
+    "skenario": "scenario:absent_M",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 0,
+    "komponen": 4,
+    "derajat_penyedia": {
+      "SQL": 0,
+      "execute software tests": 0,
+      "Python (computer programming)": 0
+    },
+    "derajat_anggota": {
+      "O": 0
+    },
+    "tunggal": 0,
+    "cakupan": "0"
+  },
+  {
+    "tim": "team:unknown",
+    "skenario": "scenario:absent_N",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 0,
+    "komponen": 4,
+    "derajat_penyedia": {
+      "SQL": 0,
+      "execute software tests": 0,
+      "Python (computer programming)": 0
+    },
+    "derajat_anggota": {
+      "O": 0
+    },
+    "tunggal": 0,
+    "cakupan": "0"
+  },
+  {
+    "tim": "team:unknown",
+    "skenario": "scenario:absent_O",
+    "W": "0",
+    "anggota_aktif": 0,
+    "simpul": 3,
+    "relasi": 0,
+    "komponen": 3,
+    "derajat_penyedia": {
+      "SQL": 0,
+      "execute software tests": 0,
+      "Python (computer programming)": 0
+    },
+    "derajat_anggota": {},
+    "tunggal": 0,
+    "cakupan": "0"
+  },
+  {
+    "tim": "team:unknown",
+    "skenario": "scenario:baseline",
+    "W": "0",
+    "anggota_aktif": 1,
+    "simpul": 4,
+    "relasi": 0,
+    "komponen": 4,
+    "derajat_penyedia": {
+      "SQL": 0,
+      "execute software tests": 0,
+      "Python (computer programming)": 0
+    },
+    "derajat_anggota": {
+      "O": 0
+    },
+    "tunggal": 0,
+    "cakupan": "0"
+  }
+]

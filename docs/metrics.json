@@ -1,0 +1,66 @@
+{
+  "metrics": {
+    "backup": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "single": {
+      "tp": 33,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "single_uncertain": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "unconfirmed": {
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "unsupported": {
+      "tp": 18,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    }
+  },
+  "decisions": 90,
+  "sizes": [
+    [
+      1,
+      15,
+      1,
+      0
+    ],
+    [
+      2,
+      105,
+      31,
+      0
+    ],
+    [
+      3,
+      455,
+      271,
+      19
+    ],
+    [
+      4,
+      1365,
+      1102,
+      255
+    ]
+  ]
+}

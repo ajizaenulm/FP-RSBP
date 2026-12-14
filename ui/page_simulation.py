@@ -148,7 +148,7 @@ def build_pyvis_html(
     supports_after = evaluate_competency_support(snapshot, team_members, excluded_codes={absent_code})
     support_by_id = {s.competency_id: s for s in supports_after}
 
-    net = Network(height="420px", width="100%", directed=True, bgcolor="#FFFFFF", font_color="#222222")
+    net = Network(cdn_resources="in_line", height="420px", width="100%", directed=True, bgcolor="#FFFFFF", font_color="#222222")
     net.barnes_hut(gravity=-4000, spring_length=140)
 
     net.add_node(
@@ -208,9 +208,8 @@ def render_simulation_page(
         "merupakan data sintetis (bukan data observasi individu nyata)."
     )
 
-    store = _cached_cypher_store(str(DEFAULT_CYPHER_PATH))
-
     if snapshot is None or team_members is None:
+        store = _cached_cypher_store(str(DEFAULT_CYPHER_PATH))
         with st.sidebar:
             st.subheader("Konfigurasi Simulasi")
             source_mode = st.radio(
@@ -263,8 +262,8 @@ def render_simulation_page(
                     scenario_id=scenario_id,
                     max_team_size=max_team_size,
                 )
-            except Exception as exc:
-                st.error(f"Gagal terhubung ke Neo4j lokal: {exc}")
+            except Exception:
+                st.error("Gagal terhubung ke Neo4j lokal. Periksa konfigurasi .env dan basis data.")
                 st.info("Beralih ke sumber `RSBP_ALL_IN_ONE.cypher (Lokal)` di sidebar untuk mode offline.")
                 return
         else:
@@ -275,6 +274,13 @@ def render_simulation_page(
                 max_team_size=max_team_size,
             )
 
+    if len(set(team_members)) > snapshot.max_team_size:
+        st.warning("Ukuran tim melebihi batas anggota. Kurangi anggota atau naikkan batas.")
+        return
+    active = [c.code for c in snapshot.candidates if c.code in team_members and c.available]
+    if not active:
+        st.info("Semua anggota sudah tidak tersedia. Pilih anggota aktif untuk simulasi.")
+        return
     team_eval = evaluate_team(snapshot, team_members)
     net_metrics = evaluate_team_network(snapshot, team_members)
 
@@ -286,7 +292,9 @@ def render_simulation_page(
 
     absent_code = st.selectbox(
         "Pilih satu anggota yang dinyatakan tidak tersedia (absen):",
-        options=list(team_eval.members),
+        options=active,
+        index=active.index("E") if "E" in active else 0,
+        key=f"loss:{snapshot.project_id}:{snapshot.scenario_id}:{team_eval.members}",
         format_func=lambda code: f"Kandidat {code}",
     )
 
@@ -331,6 +339,8 @@ def render_simulation_page(
         st.warning(
             "Kompetensi kehilangan dukungan: " + ", ".join(impact.newly_unsupported)
         )
+        if not any(opt.replacement_type=="full" for opt in impact.replacements):
+            st.info("Tidak ada satu pengganti yang memulihkan seluruh kompetensi yang hilang.")
         rep_rows = [
             {
                 "Kandidat": f"Kandidat {opt.candidate_code}" if opt.candidate_code else "-",
@@ -364,7 +374,7 @@ def render_simulation_page(
                     "Cakupan Sesudah": f"{item.coverage_after:.2%}",
                     "Kehilangan Dukungan": ", ".join(item.newly_unsupported) or "-",
                 }
-                for item in all_losses
+                for item in all_losses if item.absent_code in active
             ]
         )
         st.dataframe(loss_df, width="stretch", hide_index=True)
