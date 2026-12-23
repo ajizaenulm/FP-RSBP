@@ -77,15 +77,23 @@ def test_ui_roundtrip():
         str(Path(__file__).resolve().parents[1] / "ui/app.py"), default_timeout=20
     ).run()
     assert not a.exception and not a.error
-    a.radio[1].set_value("A–F sesuai Tabel 2").run()
-    assert a.metric[0].value == "D + E" and a.metric[1].value == "D + E + F"
-
-    def unavailable():
-        return next(m for m in a.multiselect if m.label == "Kandidat tidak tersedia")
-
-    unavailable().set_value(["D", "E"]).run()
-    assert any("Semua anggota" in m.value for m in a.info)
-    unavailable().set_value([]).run()
-    assert not a.exception and a.metric[-4].value == "100.00%"
-    a.radio[1].set_value("Semua kandidat").run()
-    assert not a.exception and a.metric[0].value == "N"
+    a.button(key="compare").click().run()
+    assert any("Dimas, Eka, Farhan" in m.value for m in a.get("html"))
+    a.button(key="test_compact").click().run()
+    assert a.selectbox(key="team_choice").value == "DE"
+    a.button(key="project").click().run()
+    a.multiselect[0].set_value(["D", "E"]).run()
+    a.button(key="compare").click().run()
+    a.button(key="custom_team").click().run()
+    assert not set("DE").intersection(a.session_state["case"].pool)
+    a.button(key="project").click().run()
+    a.multiselect[0].set_value([]).run()
+    a.button(key="compare").click().run()
+    a.button(key="test_compact").click().run()
+    assert a.selectbox(key="team_choice").value == "DE"
+    assert any("66,67%" in e.value for e in a.get("html"))
+    a.button(key="project").click().run()
+    a.radio(key="cfg_pool").set_value("15 karyawan").run()
+    a.button(key="compare").click().run()
+    a.button(key="test_compact").click().run()
+    assert not a.exception and a.selectbox(key="team_choice").value == "N"

@@ -81,33 +81,43 @@ def app():
 def test_ui():
     a = app()
     assert not a.exception and not a.error
-    assert a.dataframe[0].value.iloc[0]["Tim"] == "N"
-    assert [v.value for v in a.metric][-4:-2] == ["100.00%", "66.67%"]
-    a.slider[0].set_value(1).run()
-    assert all(
-        len(x.value) <= 1 for x in a.multiselect if x.label.startswith("Anggota")
-    )
-    a.slider[0].set_value(4).run()
-    a.multiselect(key="eval:project:demo:4:team:compact").set_value(list("ABCDE")).run()
-    assert a.error or all(
-        len(x.value) <= 4 for x in a.multiselect if x.label.startswith("Anggota")
-    )
+    a.radio(key="cfg_pool").set_value("15 karyawan").run()
+    a.button(key="compare").click().run()
+    a.button(key="test_compact").click().run()
+    assert a.selectbox(key="team_choice").value == "N"
+    a.button(key="project").click().run()
+    a.slider(key="cfg_limit").set_value(1).run()
+    a.button(key="compare").click().run()
+    a.button(key="custom_team").click().run()
+    a.multiselect(key="team_manual").set_value(["A", "D"]).run()
+    assert a.error or len(a.multiselect(key="team_manual").value) <= 1
+    a.button(key="project").click().run()
+    a.slider(key="cfg_limit").set_value(4).run()
+    a.button(key="compare").click().run()
+    a.button(key="custom_team").click().run()
+    a.multiselect(key="team_manual").set_value(list("ABCDE")).run()
+    assert a.error or len(a.multiselect(key="team_manual").value) <= 4
 
 
 def test_custom():
-    a = app()
-    next(c for c in a.selectbox if c.label == "Proyek").set_value(
-        "project:custom"
-    ).run()
-    skills = a.multiselect(key="custom-skills")
-    assert len(skills.options) == 1158
     from ui.page_input import catalog
 
-    s = next(k for k, v in catalog().items() if v == "Haskell")
-    skills.set_value([s]).run()
-    assert a.warning and "Haskell" in a.warning[0].value and not a.exception
+    a = app()
+    a.selectbox(key="cfg_project").set_value("project:custom").run()
+    sk = a.multiselect(key="custom-skills")
+    assert len(sk.options) == 1158
+    uri = next(u for u, v in catalog().items() if v == "Haskell")
+    sk.set_value([uri]).run()
+    a.button(key="compare").click().run()
+    assert "Haskell" in a.warning[0].value
+    a.button(key="project").click().run()
     a.checkbox[0].check().run()
-    next(c for c in a.selectbox if c.label == "Kandidat A").set_value("owned").run()
-    assert not a.exception and a.dataframe[0].value.iloc[0]["Tim"] == "A"
+    next(c for c in a.selectbox if c.label == "Andi (A)").set_value("owned").run()
+    a.button(key="compare").click().run()
+    assert not a.exception and not a.warning
+    a.button(key="test_compact").click().run()
+    assert a.selectbox(key="team_choice").value == "A"
+    a.button(key="project").click().run()
     a.checkbox[0].uncheck().run()
-    assert a.warning
+    a.button(key="compare").click().run()
+    assert a.warning and not a.exception

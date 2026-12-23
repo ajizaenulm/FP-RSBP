@@ -155,7 +155,7 @@ def test_proposal_tabel_2_compact_vs_resilient(graph_store):
     assert "F" in full_codes_d
     assert "C" in full_codes_d
 
-    # Tim tahan gangguan E+D+F memiliki W = 1.0 dan tidak kehilangan dukungan saat 1 anggota absen
+    # Tim dengan cadangan E+D+F memiliki W = 1.0 dan tidak kehilangan dukungan saat 1 anggota absen
     _, resilient_members = get_team_info(graph_store, "team:resilient")
     assert resilient_members == ("D", "E", "F")
     resilient_eval = evaluate_team(snapshot, resilient_members)

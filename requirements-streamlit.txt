@@ -1,0 +1,6 @@
+# Aplikasi lokal dan koneksi opsional ke Neo4j. Python 3.12 direkomendasikan.
+streamlit>=1.55,<2
+networkx>=3.3,<4
+graphviz>=0.20
+pyvis==0.3.2
+neo4j>=5.26,<7
