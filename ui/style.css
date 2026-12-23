@@ -1,0 +1,54 @@
+[data-testid="stMainBlockContainer"] {max-width:1070px;padding:3.6rem 2rem 3.5rem}
+[data-testid="stHeader"] {background:transparent}
+.stApp {font-variant-numeric:tabular-nums}
+.stApp [data-testid="stHeadingWithActionElements"] h3 {font-size:1.15rem;letter-spacing:-.02em;padding-top:3px}
+.stApp button[kind] {border-radius:10px;font-weight:600}
+.stApp [data-testid="stForm"], .stApp [data-testid="stVerticalBlockBorderWrapper"] {border-radius:15px}
+.stApp details {border-color:#d9e4e8}
+.brand {display:flex;align-items:center;gap:11px;line-height:1}
+.brand b {font-size:18px;color:#123552;letter-spacing:-.5px}
+.brand span {font-size:13px;color:#4d6678;border-left:1px solid #bbcdd5;padding-left:12px}
+.overline {font-weight:750;font-size:11.5px;color:#006b64;letter-spacing:1.6px;margin:5px 0}
+h1.question {color:#102f4d;font-size:clamp(25px,3.5vw,34px);font-weight:740;line-height:1.18;letter-spacing:-1.1px;padding:0 0 6px}
+.lead {color:#476177;line-height:1.48;font-size:16px;max-width:920px}
+.tasks,.meters {display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:12px}
+.task {padding:14px 16px;background:#f0f6f9;border-radius:12px;font-size:14px;color:#415e74}
+.task b {color:#142f49;display:block;font-size:16px;margin-bottom:3px}
+.task i {color:#08736d;font-size:12px;font-style:normal;margin-right:6px}
+.matrix {overflow:auto;max-height:370px;border:1px solid #d8e4ea;border-radius:12px}
+.matrix table {width:100%;font-size:14.5px;border-collapse:collapse;color:#183a54;line-height:1.36}
+.matrix table th,.matrix table td {text-align:left;border:none;border-bottom:1px solid #e0e9ee;padding:9px 14px;vertical-align:middle}
+.matrix table th {background:#eff5f8;position:sticky;top:0;z-index:1;font-weight:600;font-size:13.5px;color:#36566f}
+.matrix td:first-child {font-weight:600}
+.matrix tr:last-child td {border:none}
+.tip {border-radius:10px;line-height:1.55;padding:12px 17px;font-size:15px}
+.tip strong {display:block;margin-bottom:2px}
+.ok {color:#045a54;background:#e4f6f1}
+.risk {background:#fff3dd;color:#814900}
+.meter {padding:14px 18px;border-radius:12px;background:#edf4fa;color:#21486a}
+.meter strong {display:block;font-weight:700;font-size:30px;letter-spacing:-1px;line-height:1.3}
+.meter small {font-size:14px}
+.meter span {font-weight:600;font-size:14px}
+.meter.good {background:#dff4ef;color:#035951}
+.meter.lost {background:#fff1d9;color:#824800}
+.team-title {color:#45617b;font-weight:650;font-size:15px}
+.team-names {font-size:25px;line-height:1.3;font-weight:700;color:#143956;letter-spacing:-.7px;margin:6px 0 12px}
+.score {display:flex;justify-content:space-between;gap:10px;font-size:14.5px;margin:9px 0 5px}
+.track {height:7px;background:#e5edf0;border-radius:8px;overflow:hidden}
+.track i {display:block;height:100%;background:#078379}
+.track i.warn {background:#c5801e}
+.summary {font-size:14px;color:#465e70;border-top:1px solid #e1e9ed;padding-top:12px}
+@media(max-width:680px){
+ [data-testid="stMainBlockContainer"] {padding:3.1rem 1rem}
+ .brand span {display:none}
+ .matrix table th,.matrix table td {font-size:13px;padding:8px}
+ .tasks,.meters {grid-template-columns:1fr;gap:6px}
+ .task,.meter {padding:9px 12px}
+ .meter strong {font-size:23px;display:inline-block;margin:0 10px}
+ .task b {display:inline;margin-right:5px}
+}
+
+.brand .mark {width:32px;height:32px;display:inline-block;border-radius:9px;background:radial-gradient(circle at 50% 29%,white 3px,transparent 4px),radial-gradient(circle at 28% 68%,white 3px,transparent 4px),radial-gradient(circle at 72% 68%,#F8C05C 3px,transparent 4px),#046b68}
+.stApp h1.question {margin:0!important;padding:0 0 7px!important}
+.matrix td.yes {font-weight:600;color:#006861;background:#ecf8f5}
+.matrix td.none {font-weight:600;color:#865315;background:#fff5e3}

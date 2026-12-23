@@ -1,73 +1,54 @@
-"""Jalankan dari root dengan streamlit run ui/app.py atau streamlit run app.py."""
+"""Jalankan dari folder proyek dengan python -m streamlit run ui/app.py."""
 
-import sys
 from pathlib import Path
+import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import streamlit as st
-from ui.page_input import inputs
-from ui.page_recommend import recommend
-from ui.page_explain import show_team
-from ui.page_simulation import render_simulation_page
-from src.neo4j_client import snapshot
+from ui.presentation import PROJECTS, go, reset
+from ui.page_input import configure
+from ui.page_recommend import compare
+from ui.page_simulation import simulate
 
 
 def main():
-    st.set_page_config(page_title="RSBP · Tim proyek", layout="wide")
-    st.title("Pembentukan tim proyek")
-    st.caption(
-        "Profil sintetis. Cakupan kompetensi tidak menjamin keberhasilan proyek."
+    st.set_page_config(page_title="Pemilihan tim proyek · RSBP", layout="wide")
+    st.html(Path(__file__).with_name("style.css"))
+    brand, action = st.columns([4, 1], vertical_alignment="center")
+    brand.html(
+        """<div class='brand'><i class="mark" aria-hidden="true"></i><b>Pemilihan tim proyek</b><span>RSBP &nbsp; / &nbsp; Informatika ITS</span></div>"""
     )
-    try:
-        with st.sidebar:
-            ds, p, limit, absent = inputs()
-        snap = snapshot(ds, p.id, absent, limit)
-        search, ev, sim = st.tabs(
-            ["Rekomendasi", "Evaluasi dan graf", "Simulasi absensi"]
+    action.button(
+        "Mulai ulang", key="reset", on_click=reset, icon=":material/restart_alt:"
+    )
+    step = st.session_state.get("stage", 1)
+    if step == 1:
+        configure()
+        return
+    # Tetap pertahankan pengaturan awal saat widget langkah pertama tidak terlihat.
+    for key in list(st.session_state):
+        if key.startswith("cfg_") or key in ("source", "custom-skills"):
+            st.session_state[key] = st.session_state[key]
+    case = st.session_state.case
+    st.html(
+        f"<div class='summary'>{PROJECTS.get(case.pid,'Proyek pilihan')} &nbsp; · &nbsp; {len(case.pool)} karyawan tersedia &nbsp; · &nbsp; Maksimal {case.limit} anggota &nbsp; · &nbsp; {case.record['source']}</div>"
+    )
+    if step == 2:
+        compare(case)
+    else:
+        simulate(case)
+    with st.container(horizontal=True):
+        st.button(
+            "Ubah proyek", key="project", on_click=go, args=(1,), icon=":material/tune:"
         )
-        with search:
-            recommend(ds, p, limit, absent)
-        with ev:
-            options = [
-                k
-                for k, v in ds.teams.items()
-                if v.project == p.id and len(v.members) <= limit
-            ]
-            choice = st.selectbox(
-                "Tim contoh",
-                options + ["manual"],
-                format_func=lambda k: (
-                    "Pilih sendiri" if k == "manual" else ds.teams[k].name
-                ),
+        if step == 3:
+            st.button(
+                "Bandingkan tim",
+                key="back",
+                on_click=go,
+                args=(2,),
+                icon=":material/arrow_back:",
             )
-            default = [] if choice == "manual" else list(ds.teams[choice].members)
-            team = st.multiselect(
-                "Anggota",
-                p.eligible,
-                default=default,
-                max_selections=limit,
-                key=f"eval:{p.id}:{limit}:{choice}",
-            )
-            if len(team) > limit:
-                st.error("Tim melampaui batas anggota.")
-            elif team:
-                show_team(ds, p, team, absent, snap)
-            else:
-                st.info("Pilih satu tim untuk melihat dukungan.")
-        with sim:
-            members = st.multiselect(
-                "Anggota tim",
-                p.eligible,
-                default=team[:limit],
-                max_selections=limit,
-                key=f"sim:{p.id}:{limit}:{tuple(team)}",
-            )
-            if members:
-                render_simulation_page(snap, members)
-            else:
-                st.info("Pilih anggota yang ingin disimulasikan.")
-    except ValueError as exc:
-        st.error(str(exc))
 
 
 if __name__ == "__main__":
